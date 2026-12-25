@@ -1,0 +1,40 @@
+name: Daily OTT Tracker Sync
+
+on:
+  schedule:
+    # Runs every day at 00:15 UTC (05:45 AM IST) - independent of Movie Sync & Trailer Center
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-ott:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run OTT Tracker sync
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python3 scripts/sync_ott.py
+
+      - name: Commit ott_tracker_live.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add data/ott_tracker_live.json
+          if git diff --staged --quiet; then
+            echo "No OTT changes to commit."
+          else
+            git commit -m "chore: daily OTT tracker sync ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
