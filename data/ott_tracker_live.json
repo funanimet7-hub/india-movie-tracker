@@ -1,0 +1,1969 @@
+{
+  "schema_version": 1,
+  "feature": "ott_tracker",
+  "region": "IN",
+  "updated_at_iso": "2026-12-25T14:48:02+05:30",
+  "updated_label": "25 Dec, 02:48 PM IST",
+  "counts": {
+    "all": 30,
+    "netflix": 15,
+    "prime": 15,
+    "jiohotstar": 15,
+    "sonyliv": 4,
+    "zee5": 0,
+    "other": 15
+  },
+  "platforms": {
+    "all": [
+      {
+        "id": 82596,
+        "media_type": "SERIES",
+        "title": "Emily in Paris",
+        "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.5,
+        "seasons": 6,
+        "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+        "popularity": 83.0
+      },
+      {
+        "id": 292741,
+        "media_type": "SERIES",
+        "title": "Nocturne",
+        "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Apple TV",
+          "Apple TV Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "prime"
+        ],
+        "rating": 7.5,
+        "seasons": 1,
+        "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+        "popularity": 73.3
+      },
+      {
+        "id": 1457866,
+        "media_type": "MOVIE",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+        "release_date_iso": "2026-12-23",
+        "release_date": "23 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.4,
+        "seasons": 0,
+        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and...",
+        "popularity": 179.5
+      },
+      {
+        "id": 1620334,
+        "media_type": "MOVIE",
+        "title": "Revenge",
+        "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+        "release_date_iso": "2026-12-23",
+        "release_date": "23 Dec 2026",
+        "lang": "PL",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 4.0,
+        "seasons": 0,
+        "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
+        "popularity": 139.3
+      },
+      {
+        "id": 310209,
+        "media_type": "SERIES",
+        "title": "Nine to Six",
+        "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+        "release_date_iso": "2026-12-23",
+        "release_date": "23 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 4.9,
+        "seasons": 1,
+        "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+        "popularity": 15.8
+      },
+      {
+        "id": 107113,
+        "media_type": "SERIES",
+        "title": "Only Murders in the Building",
+        "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+        "release_date_iso": "2026-12-22",
+        "release_date": "22 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 6,
+        "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+        "popularity": 198.0
+      },
+      {
+        "id": 4656,
+        "media_type": "SERIES",
+        "title": "Raw",
+        "poster_path": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+        "release_date_iso": "2026-12-21",
+        "release_date": "21 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 6.7,
+        "seasons": 35,
+        "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+        "popularity": 168.9
+      },
+      {
+        "id": 303552,
+        "media_type": "SERIES",
+        "title": "The Substitute",
+        "poster_path": "/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+        "release_date_iso": "2026-12-21",
+        "release_date": "21 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 8.0,
+        "seasons": 1,
+        "overview": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
+        "popularity": 13.8
+      },
+      {
+        "id": 456,
+        "media_type": "SERIES",
+        "title": "The Simpsons",
+        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 38,
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
+        "popularity": 237.2
+      },
+      {
+        "id": 259909,
+        "media_type": "SERIES",
+        "title": "Dexter: Resurrection",
+        "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 8.6,
+        "seasons": 2,
+        "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+        "popularity": 130.4
+      },
+      {
+        "id": 81723,
+        "media_type": "SERIES",
+        "title": "The Gilded Age",
+        "poster_path": "/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.7,
+        "seasons": 5,
+        "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adherin...",
+        "popularity": 101.6
+      },
+      {
+        "id": 258862,
+        "media_type": "SERIES",
+        "title": "Sacred Jewel",
+        "poster_path": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 6.9,
+        "seasons": 1,
+        "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, the...",
+        "popularity": 36.8
+      },
+      {
+        "id": 302987,
+        "media_type": "SERIES",
+        "title": "Gift",
+        "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.0,
+        "seasons": 1,
+        "overview": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+        "popularity": 19.4
+      },
+      {
+        "id": 30983,
+        "media_type": "SERIES",
+        "title": "Detective Conan",
+        "poster_path": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
+        "release_date_iso": "2026-12-19",
+        "release_date": "19 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Anime Times Amazon Channel"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime"
+        ],
+        "rating": 8.0,
+        "seasons": 1,
+        "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+        "popularity": 102.5
+      },
+      {
+        "id": 940009,
+        "media_type": "MOVIE",
+        "title": "Ray Gunn",
+        "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.9,
+        "seasons": 0,
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "popularity": 192.3
+      },
+      {
+        "id": 153312,
+        "media_type": "SERIES",
+        "title": "Tulsa King",
+        "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 8.3,
+        "seasons": 4,
+        "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+        "popularity": 180.8
+      },
+      {
+        "id": 57532,
+        "media_type": "SERIES",
+        "title": "PAW Patrol",
+        "poster_path": "/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Netflix Kids",
+          "Tata Play"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other"
+        ],
+        "rating": 7.0,
+        "seasons": 14,
+        "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+        "popularity": 102.2
+      },
+      {
+        "id": 220542,
+        "media_type": "SERIES",
+        "title": "The Apothecary Diaries",
+        "poster_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.7,
+        "seasons": 1,
+        "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
+        "popularity": 95.8
+      },
+      {
+        "id": 296244,
+        "media_type": "SERIES",
+        "title": "Frisco King",
+        "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 8.6,
+        "seasons": 1,
+        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+        "popularity": 79.9
+      },
+      {
+        "id": 256726,
+        "media_type": "SERIES",
+        "title": "Tantara",
+        "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.8,
+        "seasons": 1,
+        "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+        "popularity": 73.1
+      },
+      {
+        "id": 1384528,
+        "media_type": "MOVIE",
+        "title": "O.M: Operation Mole",
+        "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "TA",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.6,
+        "seasons": 0,
+        "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+        "popularity": 30.3
+      },
+      {
+        "id": 1619544,
+        "media_type": "MOVIE",
+        "title": "Crappy Birthday to You",
+        "poster_path": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "ES",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 5.4,
+        "seasons": 0,
+        "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
+        "popularity": 23.3
+      },
+      {
+        "id": 1417487,
+        "media_type": "MOVIE",
+        "title": "Chor Nikal Ke Bhaga 2",
+        "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "HI",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 4.4,
+        "seasons": 0,
+        "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+        "popularity": 40.1
+      },
+      {
+        "id": 320759,
+        "media_type": "SERIES",
+        "title": "Hide and See!",
+        "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "TR",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 6.1,
+        "seasons": 1,
+        "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+        "popularity": 27.4
+      },
+      {
+        "id": 283220,
+        "media_type": "SERIES",
+        "title": "Quiztopia",
+        "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 5.3,
+        "seasons": 1,
+        "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+        "popularity": 22.0
+      },
+      {
+        "id": 291074,
+        "media_type": "SERIES",
+        "title": "ted: the animated series",
+        "poster_path": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 6.8,
+        "seasons": 1,
+        "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+        "popularity": 21.0
+      },
+      {
+        "id": 289729,
+        "media_type": "SERIES",
+        "title": "Unaccustomed Earth",
+        "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 6.6,
+        "seasons": 1,
+        "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+        "popularity": 20.6
+      },
+      {
+        "id": 14658,
+        "media_type": "SERIES",
+        "title": "Survivor",
+        "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+        "release_date_iso": "2026-12-16",
+        "release_date": "16 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.2,
+        "seasons": 51,
+        "overview": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxur...",
+        "popularity": 87.3
+      },
+      {
+        "id": 1559982,
+        "media_type": "MOVIE",
+        "title": "Give Me Some Sugah",
+        "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+        "release_date_iso": "2026-12-16",
+        "release_date": "16 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.7,
+        "seasons": 0,
+        "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+        "popularity": 36.8
+      },
+      {
+        "id": 502,
+        "media_type": "SERIES",
+        "title": "Sesame Street",
+        "poster_path": "/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
+        "release_date_iso": "2026-12-14",
+        "release_date": "14 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Netflix Kids"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.1,
+        "seasons": 56,
+        "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
+        "popularity": 98.6
+      }
+    ],
+    "netflix": [
+      {
+        "id": 82596,
+        "media_type": "SERIES",
+        "title": "Emily in Paris",
+        "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.5,
+        "seasons": 6,
+        "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+        "popularity": 83.0
+      },
+      {
+        "id": 1457866,
+        "media_type": "MOVIE",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+        "release_date_iso": "2026-12-23",
+        "release_date": "23 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.4,
+        "seasons": 0,
+        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and...",
+        "popularity": 179.5
+      },
+      {
+        "id": 1620334,
+        "media_type": "MOVIE",
+        "title": "Revenge",
+        "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+        "release_date_iso": "2026-12-23",
+        "release_date": "23 Dec 2026",
+        "lang": "PL",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 4.0,
+        "seasons": 0,
+        "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
+        "popularity": 139.3
+      },
+      {
+        "id": 4656,
+        "media_type": "SERIES",
+        "title": "Raw",
+        "poster_path": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+        "release_date_iso": "2026-12-21",
+        "release_date": "21 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 6.7,
+        "seasons": 35,
+        "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+        "popularity": 168.9
+      },
+      {
+        "id": 302987,
+        "media_type": "SERIES",
+        "title": "Gift",
+        "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.0,
+        "seasons": 1,
+        "overview": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+        "popularity": 19.4
+      },
+      {
+        "id": 30983,
+        "media_type": "SERIES",
+        "title": "Detective Conan",
+        "poster_path": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
+        "release_date_iso": "2026-12-19",
+        "release_date": "19 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Anime Times Amazon Channel"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime"
+        ],
+        "rating": 8.0,
+        "seasons": 1,
+        "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+        "popularity": 102.5
+      },
+      {
+        "id": 940009,
+        "media_type": "MOVIE",
+        "title": "Ray Gunn",
+        "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.9,
+        "seasons": 0,
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "popularity": 192.3
+      },
+      {
+        "id": 57532,
+        "media_type": "SERIES",
+        "title": "PAW Patrol",
+        "poster_path": "/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Netflix Kids",
+          "Tata Play"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other"
+        ],
+        "rating": 7.0,
+        "seasons": 14,
+        "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+        "popularity": 102.2
+      },
+      {
+        "id": 220542,
+        "media_type": "SERIES",
+        "title": "The Apothecary Diaries",
+        "poster_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.7,
+        "seasons": 1,
+        "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
+        "popularity": 95.8
+      },
+      {
+        "id": 256726,
+        "media_type": "SERIES",
+        "title": "Tantara",
+        "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.8,
+        "seasons": 1,
+        "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+        "popularity": 73.1
+      },
+      {
+        "id": 1384528,
+        "media_type": "MOVIE",
+        "title": "O.M: Operation Mole",
+        "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "TA",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.6,
+        "seasons": 0,
+        "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+        "popularity": 30.3
+      },
+      {
+        "id": 1619544,
+        "media_type": "MOVIE",
+        "title": "Crappy Birthday to You",
+        "poster_path": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "ES",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 5.4,
+        "seasons": 0,
+        "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
+        "popularity": 23.3
+      },
+      {
+        "id": 1417487,
+        "media_type": "MOVIE",
+        "title": "Chor Nikal Ke Bhaga 2",
+        "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "HI",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 4.4,
+        "seasons": 0,
+        "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+        "popularity": 40.1
+      },
+      {
+        "id": 320759,
+        "media_type": "SERIES",
+        "title": "Hide and See!",
+        "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "TR",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 6.1,
+        "seasons": 1,
+        "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+        "popularity": 27.4
+      },
+      {
+        "id": 283220,
+        "media_type": "SERIES",
+        "title": "Quiztopia",
+        "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 5.3,
+        "seasons": 1,
+        "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+        "popularity": 22.0
+      }
+    ],
+    "prime": [
+      {
+        "id": 292741,
+        "media_type": "SERIES",
+        "title": "Nocturne",
+        "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Apple TV",
+          "Apple TV Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "prime"
+        ],
+        "rating": 7.5,
+        "seasons": 1,
+        "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+        "popularity": 73.3
+      },
+      {
+        "id": 310209,
+        "media_type": "SERIES",
+        "title": "Nine to Six",
+        "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+        "release_date_iso": "2026-12-23",
+        "release_date": "23 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 4.9,
+        "seasons": 1,
+        "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+        "popularity": 15.8
+      },
+      {
+        "id": 303552,
+        "media_type": "SERIES",
+        "title": "The Substitute",
+        "poster_path": "/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+        "release_date_iso": "2026-12-21",
+        "release_date": "21 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 8.0,
+        "seasons": 1,
+        "overview": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
+        "popularity": 13.8
+      },
+      {
+        "id": 259909,
+        "media_type": "SERIES",
+        "title": "Dexter: Resurrection",
+        "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 8.6,
+        "seasons": 2,
+        "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+        "popularity": 130.4
+      },
+      {
+        "id": 258862,
+        "media_type": "SERIES",
+        "title": "Sacred Jewel",
+        "poster_path": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 6.9,
+        "seasons": 1,
+        "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, the...",
+        "popularity": 36.8
+      },
+      {
+        "id": 30983,
+        "media_type": "SERIES",
+        "title": "Detective Conan",
+        "poster_path": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
+        "release_date_iso": "2026-12-19",
+        "release_date": "19 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Anime Times Amazon Channel"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime"
+        ],
+        "rating": 8.0,
+        "seasons": 1,
+        "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+        "popularity": 102.5
+      },
+      {
+        "id": 220542,
+        "media_type": "SERIES",
+        "title": "The Apothecary Diaries",
+        "poster_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.7,
+        "seasons": 1,
+        "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
+        "popularity": 95.8
+      },
+      {
+        "id": 80748,
+        "media_type": "SERIES",
+        "title": "FBI",
+        "poster_path": "/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+        "release_date_iso": "2026-12-14",
+        "release_date": "14 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 7.9,
+        "seasons": 9,
+        "overview": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+        "popularity": 80.8
+      },
+      {
+        "id": 44006,
+        "media_type": "SERIES",
+        "title": "Chicago Fire",
+        "poster_path": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 15,
+        "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
+        "popularity": 94.5
+      },
+      {
+        "id": 58841,
+        "media_type": "SERIES",
+        "title": "Chicago P.D.",
+        "poster_path": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 14,
+        "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
+        "popularity": 81.7
+      },
+      {
+        "id": 62650,
+        "media_type": "SERIES",
+        "title": "Chicago Med",
+        "poster_path": "/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar"
+        ],
+        "rating": 8.2,
+        "seasons": 12,
+        "overview": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together. They will tackle unique new cases inspired by topical events, forging fiery relationships in the pulse-pounding pandemonium of the emergency room.",
+        "popularity": 72.5
+      },
+      {
+        "id": 4614,
+        "media_type": "SERIES",
+        "title": "NCIS",
+        "poster_path": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+        "release_date_iso": "2026-12-08",
+        "release_date": "8 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime"
+        ],
+        "rating": 7.6,
+        "seasons": 24,
+        "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+        "popularity": 200.6
+      },
+      {
+        "id": 130853,
+        "media_type": "SERIES",
+        "title": "Bad Monkey",
+        "poster_path": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+        "release_date_iso": "2026-12-08",
+        "release_date": "8 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Apple TV",
+          "Apple TV Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "prime"
+        ],
+        "rating": 7.2,
+        "seasons": 2,
+        "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+        "popularity": 112.7
+      },
+      {
+        "id": 45790,
+        "media_type": "SERIES",
+        "title": "JoJo's Bizarre Adventure",
+        "poster_path": "/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
+        "release_date_iso": "2026-12-04",
+        "release_date": "4 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Crunchyroll Amazon Channel"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "prime"
+        ],
+        "rating": 8.5,
+        "seasons": 6,
+        "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
+        "popularity": 94.3
+      },
+      {
+        "id": 2734,
+        "media_type": "SERIES",
+        "title": "Law & Order: Special Victims Unit",
+        "poster_path": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "release_date_iso": "2026-12-03",
+        "release_date": "3 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 28,
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "popularity": 287.6
+      }
+    ],
+    "jiohotstar": [
+      {
+        "id": 107113,
+        "media_type": "SERIES",
+        "title": "Only Murders in the Building",
+        "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+        "release_date_iso": "2026-12-22",
+        "release_date": "22 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 6,
+        "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+        "popularity": 198.0
+      },
+      {
+        "id": 456,
+        "media_type": "SERIES",
+        "title": "The Simpsons",
+        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 38,
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
+        "popularity": 237.2
+      },
+      {
+        "id": 81723,
+        "media_type": "SERIES",
+        "title": "The Gilded Age",
+        "poster_path": "/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.7,
+        "seasons": 5,
+        "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adherin...",
+        "popularity": 101.6
+      },
+      {
+        "id": 153312,
+        "media_type": "SERIES",
+        "title": "Tulsa King",
+        "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 8.3,
+        "seasons": 4,
+        "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+        "popularity": 180.8
+      },
+      {
+        "id": 296244,
+        "media_type": "SERIES",
+        "title": "Frisco King",
+        "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 8.6,
+        "seasons": 1,
+        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+        "popularity": 79.9
+      },
+      {
+        "id": 291074,
+        "media_type": "SERIES",
+        "title": "ted: the animated series",
+        "poster_path": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 6.8,
+        "seasons": 1,
+        "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+        "popularity": 21.0
+      },
+      {
+        "id": 14658,
+        "media_type": "SERIES",
+        "title": "Survivor",
+        "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+        "release_date_iso": "2026-12-16",
+        "release_date": "16 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.2,
+        "seasons": 51,
+        "overview": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxur...",
+        "popularity": 87.3
+      },
+      {
+        "id": 1667,
+        "media_type": "SERIES",
+        "title": "Saturday Night Live",
+        "poster_path": "/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+        "release_date_iso": "2026-12-12",
+        "release_date": "12 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 6.9,
+        "seasons": 52,
+        "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an openin...",
+        "popularity": 92.8
+      },
+      {
+        "id": 44006,
+        "media_type": "SERIES",
+        "title": "Chicago Fire",
+        "poster_path": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 15,
+        "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
+        "popularity": 94.5
+      },
+      {
+        "id": 58841,
+        "media_type": "SERIES",
+        "title": "Chicago P.D.",
+        "poster_path": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 14,
+        "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
+        "popularity": 81.7
+      },
+      {
+        "id": 62650,
+        "media_type": "SERIES",
+        "title": "Chicago Med",
+        "poster_path": "/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar"
+        ],
+        "rating": 8.2,
+        "seasons": 12,
+        "overview": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together. They will tackle unique new cases inspired by topical events, forging fiery relationships in the pulse-pounding pandemonium of the emergency room.",
+        "popularity": 72.5
+      },
+      {
+        "id": 2734,
+        "media_type": "SERIES",
+        "title": "Law & Order: Special Victims Unit",
+        "poster_path": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "release_date_iso": "2026-12-03",
+        "release_date": "3 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 28,
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "popularity": 287.6
+      },
+      {
+        "id": 549,
+        "media_type": "SERIES",
+        "title": "Law & Order",
+        "poster_path": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+        "release_date_iso": "2026-12-03",
+        "release_date": "3 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.3,
+        "seasons": 26,
+        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working...",
+        "popularity": 221.5
+      },
+      {
+        "id": 1877,
+        "media_type": "SERIES",
+        "title": "Phineas and Ferb",
+        "poster_path": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+        "release_date_iso": "2026-12-01",
+        "release_date": "1 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 7.9,
+        "seasons": 6,
+        "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+        "popularity": 81.3
+      },
+      {
+        "id": 45140,
+        "media_type": "SERIES",
+        "title": "Teen Titans Go!",
+        "poster_path": "/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+        "release_date_iso": "2026-11-28",
+        "release_date": "28 Nov 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "jiohotstar"
+        ],
+        "rating": 6.4,
+        "seasons": 10,
+        "overview": "Robin, Starfire, Raven, Beast Boy and Cyborg return in all-new, comedic adventures. They may be super heroes who save the world every day ... but somebody still has to do the laundry!",
+        "popularity": 91.1
+      }
+    ],
+    "sonyliv": [
+      {
+        "id": 220542,
+        "media_type": "SERIES",
+        "title": "The Apothecary Diaries",
+        "poster_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.7,
+        "seasons": 1,
+        "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
+        "popularity": 95.8
+      },
+      {
+        "id": 296286,
+        "media_type": "SERIES",
+        "title": "Smoking Behind the Supermarket with You",
+        "poster_path": "/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+        "release_date_iso": "2026-09-24",
+        "release_date": "24 Sep 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.4,
+        "seasons": 1,
+        "overview": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—un...",
+        "popularity": 14.5
+      },
+      {
+        "id": 284029,
+        "media_type": "SERIES",
+        "title": "The Cat and the Dragon",
+        "poster_path": "/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+        "release_date_iso": "2026-09-19",
+        "release_date": "19 Sep 2026",
+        "lang": "JA",
+        "platforms": [
+          "Crunchyroll",
+          "Sony Liv",
+          "Crunchyroll Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.1,
+        "seasons": 1,
+        "overview": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowl...",
+        "popularity": 14.4
+      },
+      {
+        "id": 1083381,
+        "media_type": "MOVIE",
+        "title": "Backrooms",
+        "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+        "release_date_iso": "2026-05-27",
+        "release_date": "27 May 2026",
+        "lang": "EN",
+        "platforms": [
+          "Sony Liv",
+          "Sonyliv Amazon Channel"
+        ],
+        "platform_keys": [
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 7.0,
+        "seasons": 0,
+        "overview": "A strange doorway appears in the basement of a furniture showroom.",
+        "popularity": 34.2
+      }
+    ],
+    "zee5": [],
+    "other": [
+      {
+        "id": 292741,
+        "media_type": "SERIES",
+        "title": "Nocturne",
+        "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Apple TV",
+          "Apple TV Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "prime"
+        ],
+        "rating": 7.5,
+        "seasons": 1,
+        "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+        "popularity": 73.3
+      },
+      {
+        "id": 107113,
+        "media_type": "SERIES",
+        "title": "Only Murders in the Building",
+        "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+        "release_date_iso": "2026-12-22",
+        "release_date": "22 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 6,
+        "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+        "popularity": 198.0
+      },
+      {
+        "id": 456,
+        "media_type": "SERIES",
+        "title": "The Simpsons",
+        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 38,
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
+        "popularity": 237.2
+      },
+      {
+        "id": 57532,
+        "media_type": "SERIES",
+        "title": "PAW Patrol",
+        "poster_path": "/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Netflix Kids",
+          "Tata Play"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other"
+        ],
+        "rating": 7.0,
+        "seasons": 14,
+        "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+        "popularity": 102.2
+      },
+      {
+        "id": 220542,
+        "media_type": "SERIES",
+        "title": "The Apothecary Diaries",
+        "poster_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.7,
+        "seasons": 1,
+        "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
+        "popularity": 95.8
+      },
+      {
+        "id": 30623,
+        "media_type": "SERIES",
+        "title": "Crayon Shin-chan",
+        "poster_path": "/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg",
+        "release_date_iso": "2026-12-12",
+        "release_date": "12 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "other"
+        ],
+        "rating": 7.7,
+        "seasons": 1,
+        "overview": "Shin-chan, the boy next door, is a walking disaster, creating chaos wherever he goes. With the body of a child and the mind of an adult, Shinchan is wreaking more havoc than any child before. Shin-chan is carefree, optimistic and gets excited about everything. This 5 year-old likes to do things his way.",
+        "popularity": 84.3
+      },
+      {
+        "id": 44006,
+        "media_type": "SERIES",
+        "title": "Chicago Fire",
+        "poster_path": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 15,
+        "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
+        "popularity": 94.5
+      },
+      {
+        "id": 58841,
+        "media_type": "SERIES",
+        "title": "Chicago P.D.",
+        "poster_path": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 14,
+        "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
+        "popularity": 81.7
+      },
+      {
+        "id": 130853,
+        "media_type": "SERIES",
+        "title": "Bad Monkey",
+        "poster_path": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+        "release_date_iso": "2026-12-08",
+        "release_date": "8 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Apple TV",
+          "Apple TV Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "prime"
+        ],
+        "rating": 7.2,
+        "seasons": 2,
+        "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+        "popularity": 112.7
+      },
+      {
+        "id": 45790,
+        "media_type": "SERIES",
+        "title": "JoJo's Bizarre Adventure",
+        "poster_path": "/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
+        "release_date_iso": "2026-12-04",
+        "release_date": "4 Dec 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Crunchyroll Amazon Channel"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "prime"
+        ],
+        "rating": 8.5,
+        "seasons": 6,
+        "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
+        "popularity": 94.3
+      },
+      {
+        "id": 2734,
+        "media_type": "SERIES",
+        "title": "Law & Order: Special Victims Unit",
+        "poster_path": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "release_date_iso": "2026-12-03",
+        "release_date": "3 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 28,
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "popularity": 287.6
+      },
+      {
+        "id": 1877,
+        "media_type": "SERIES",
+        "title": "Phineas and Ferb",
+        "poster_path": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+        "release_date_iso": "2026-12-01",
+        "release_date": "1 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 7.9,
+        "seasons": 6,
+        "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+        "popularity": 81.3
+      },
+      {
+        "id": 1416,
+        "media_type": "SERIES",
+        "title": "Grey's Anatomy",
+        "poster_path": "/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+        "release_date_iso": "2026-11-19",
+        "release_date": "19 Nov 2026",
+        "lang": "EN",
+        "platforms": [
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "other"
+        ],
+        "rating": 8.2,
+        "seasons": 23,
+        "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
+        "popularity": 207.6
+      },
+      {
+        "id": 75219,
+        "media_type": "SERIES",
+        "title": "9-1-1",
+        "poster_path": "/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
+        "release_date_iso": "2026-11-19",
+        "release_date": "19 Nov 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.2,
+        "seasons": 10,
+        "overview": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
+        "popularity": 91.0
+      },
+      {
+        "id": 30984,
+        "media_type": "SERIES",
+        "title": "Bleach",
+        "poster_path": "/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
+        "release_date_iso": "2026-10-27",
+        "release_date": "27 Oct 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Crunchyroll Amazon Channel"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "prime"
+        ],
+        "rating": 8.3,
+        "seasons": 2,
+        "overview": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead f...",
+        "popularity": 126.8
+      }
+    ]
+  }
+}
