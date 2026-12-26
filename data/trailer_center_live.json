@@ -2,16 +2,28 @@
   "schema_version": 1,
   "feature": "trailer_center",
   "region": "IN",
-  "updated_at_iso": "2026-12-25T14:48:06+05:30",
-  "updated_label": "25 Dec, 02:48 PM IST",
+  "updated_at_iso": "2026-12-26T07:00:49+05:30",
+  "updated_label": "26 Dec, 07:00 AM IST",
   "counts": {
-    "bollywood": 14,
+    "bollywood": 13,
     "hollywood": 15,
     "south_indian": 15,
     "hindi_dubbed": 15
   },
   "categories": {
     "bollywood": [
+      {
+        "id": 1395907,
+        "title": "Adhure Hum Adhure Tum",
+        "video_key": "M2wxzsMf7Fw",
+        "video_title": "Adhure Hum Adhure Tum | Official Trailer | Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-18",
+        "published_date": "18 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/M2wxzsMf7Fw/hqdefault.jpg",
+        "lang": "HI",
+        "popularity": 14.0
+      },
       {
         "id": 1214368,
         "title": "Golmaal 5",
@@ -23,18 +35,6 @@
         "thumbnail_url": "https://i.ytimg.com/vi/lb8FebGKTIg/hqdefault.jpg",
         "lang": "HI",
         "popularity": 11.3
-      },
-      {
-        "id": 1395907,
-        "title": "Adhure Hum Adhure Tum",
-        "video_key": "M2wxzsMf7Fw",
-        "video_title": "Adhure Hum Adhure Tum | Official Trailer | Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-12-18",
-        "published_date": "18 Dec 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/M2wxzsMf7Fw/hqdefault.jpg",
-        "lang": "HI",
-        "popularity": 10.0
       },
       {
         "id": 1145110,
@@ -59,18 +59,6 @@
         "thumbnail_url": "https://i.ytimg.com/vi/GdQmEBFxuJg/hqdefault.jpg",
         "lang": "HI",
         "popularity": 40.1
-      },
-      {
-        "id": 1395627,
-        "title": "Vrushakarma",
-        "video_key": "R3AzRsIqxb0",
-        "video_title": "Official Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-11-26",
-        "published_date": "26 Nov 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
-        "lang": "HI",
-        "popularity": 12.0
       },
       {
         "id": 1698932,
@@ -228,7 +216,7 @@
         "published_date": "24 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/dUxQ3ltEEwU/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 44.3
+        "popularity": 40.8
       },
       {
         "id": 1003596,
@@ -240,7 +228,7 @@
         "published_date": "23 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/WwXD5OTlyHg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 1204.2
+        "popularity": 1120.1
       },
       {
         "id": 1559982,
@@ -276,7 +264,7 @@
         "published_date": "10 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/lF9n06SMDPU/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 22.5
+        "popularity": 26.7
       },
       {
         "id": 1457866,
@@ -374,7 +362,7 @@
         "published_date": "24 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/MyblU769-Es/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 2.8
+        "popularity": 3.6
       },
       {
         "id": 1494621,
@@ -386,7 +374,19 @@
         "published_date": "21 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/vwyPoNchE5s/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 5.1
+        "popularity": 5.7
+      },
+      {
+        "id": 1443139,
+        "title": "Reality",
+        "video_key": "X5hr2cT26ZA",
+        "video_title": "Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-18",
+        "published_date": "18 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/X5hr2cT26ZA/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 3.3
       },
       {
         "id": 1504729,
@@ -494,7 +494,7 @@
         "published_date": "30 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/_kmYit57O_4/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 4.6
+        "popularity": 4.5
       },
       {
         "id": 1213227,
@@ -509,6 +509,18 @@
         "popularity": 5.0
       },
       {
+        "id": 1395627,
+        "title": "Vrushakarma",
+        "video_key": "R3AzRsIqxb0",
+        "video_title": "Official Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-11-26",
+        "published_date": "26 Nov 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 12.0
+      },
+      {
         "id": 1713050,
         "title": "Alias Rukmini",
         "video_key": "cRLn0QiWoxY",
@@ -519,30 +531,6 @@
         "thumbnail_url": "https://i.ytimg.com/vi/cRLn0QiWoxY/hqdefault.jpg",
         "lang": "TE",
         "popularity": 4.4
-      },
-      {
-        "id": 1596658,
-        "title": "Hello Kadhal",
-        "video_key": "w_xelqOAdRk",
-        "video_title": "Hello Kadhal Trailer | Arya | Nikhila Vimal | Vaishnavi Chaitanya | Nikhil Muraly |G V Prakash Kumar",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-11-23",
-        "published_date": "23 Nov 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/w_xelqOAdRk/hqdefault.jpg",
-        "lang": "TA",
-        "popularity": 2.7
-      },
-      {
-        "id": 1179380,
-        "title": "Cosmic Samson",
-        "video_key": "EA-a7RR-7DY",
-        "video_title": "Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-11-22",
-        "published_date": "22 Nov 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/EA-a7RR-7DY/hqdefault.jpg",
-        "lang": "ML",
-        "popularity": 4.3
       }
     ],
     "hindi_dubbed": [
@@ -586,6 +574,19 @@
         "hindi_dubbed": true
       },
       {
+        "id": 1395627,
+        "title": "Vrushakarma",
+        "video_key": "R3AzRsIqxb0",
+        "video_title": "Official Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-11-26",
+        "published_date": "26 Nov 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 12.0,
+        "hindi_dubbed": true
+      },
+      {
         "id": 1003596,
         "title": "Avengers: Doomsday",
         "video_key": "WwXD5OTlyHg",
@@ -595,7 +596,7 @@
         "published_date": "23 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/WwXD5OTlyHg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 1204.2,
+        "popularity": 1120.1,
         "hindi_dubbed": true
       },
       {
@@ -700,19 +701,6 @@
         "thumbnail_url": "https://i.ytimg.com/vi/6Xk1XvhUGPM/hqdefault.jpg",
         "lang": "TE",
         "popularity": 3.2,
-        "hindi_dubbed": true
-      },
-      {
-        "id": 1612811,
-        "title": "Disco",
-        "video_key": "1tbm9VSkYG4",
-        "video_title": "Official Teaser",
-        "trailer_type": "TEASER",
-        "published_iso": "2026-10-22",
-        "published_date": "22 Oct 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/1tbm9VSkYG4/hqdefault.jpg",
-        "lang": "ML",
-        "popularity": 2.4,
         "hindi_dubbed": true
       },
       {
