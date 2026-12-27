@@ -2,10 +2,10 @@
   "schema_version": 1,
   "feature": "trailer_center",
   "region": "IN",
-  "updated_at_iso": "2026-12-26T07:00:49+05:30",
-  "updated_label": "26 Dec, 07:00 AM IST",
+  "updated_at_iso": "2026-12-27T07:01:37+05:30",
+  "updated_label": "27 Dec, 07:01 AM IST",
   "counts": {
-    "bollywood": 13,
+    "bollywood": 15,
     "hollywood": 15,
     "south_indian": 15,
     "hindi_dubbed": 15
@@ -34,7 +34,7 @@
         "published_date": "18 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/lb8FebGKTIg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 11.3
+        "popularity": 11.1
       },
       {
         "id": 1145110,
@@ -46,7 +46,7 @@
         "published_date": "16 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6AEju7_sZxg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 140.7
+        "popularity": 169.4
       },
       {
         "id": 1417487,
@@ -58,7 +58,7 @@
         "published_date": "4 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/GdQmEBFxuJg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 40.1
+        "popularity": 35.7
       },
       {
         "id": 1698932,
@@ -70,7 +70,7 @@
         "published_date": "18 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/5clmFyvV08Q/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 2.8
+        "popularity": 3.3
       },
       {
         "id": 1209723,
@@ -82,7 +82,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/yTSDTmdLb0k/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 8.3
+        "popularity": 7.8
       },
       {
         "id": 1510775,
@@ -94,7 +94,7 @@
         "published_date": "11 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uwL2o2GnCrg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.3
+        "popularity": 3.9
       },
       {
         "id": 1475768,
@@ -106,7 +106,7 @@
         "published_date": "10 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/fA8-gXDoAk8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 4.8
+        "popularity": 4.6
       },
       {
         "id": 1755818,
@@ -118,7 +118,7 @@
         "published_date": "6 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/IhiydXy0LcI/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 6.0
+        "popularity": 6.5
       },
       {
         "id": 1493572,
@@ -130,7 +130,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/ym4y_aPk0io/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.7
+        "popularity": 3.5
       },
       {
         "id": 1489396,
@@ -142,7 +142,19 @@
         "published_date": "30 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/nCa4BGy3MJ8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 10.4
+        "popularity": 10.2
+      },
+      {
+        "id": 1802464,
+        "title": "Meethe Mein Kya Hai",
+        "video_key": "Jg8Gz0evaZw",
+        "video_title": "Official Trailer [Subtitled]",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-10-21",
+        "published_date": "21 Oct 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/Jg8Gz0evaZw/hqdefault.jpg",
+        "lang": "HI",
+        "popularity": 2.4
       },
       {
         "id": 718833,
@@ -166,22 +178,22 @@
         "published_date": "15 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/AYkPRN874m8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 91.2
+        "popularity": 87.0
+      },
+      {
+        "id": 1202167,
+        "title": "Nakhrewaalii",
+        "video_key": "Gw5_UTgjVgY",
+        "video_title": "Nakhrewaalii Official Trailer|Ansh, Pragati|Rahul S|Jyoti D, Aanand L Rai, Himanshu S|30 Oct Release",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-10-15",
+        "published_date": "15 Oct 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/Gw5_UTgjVgY/hqdefault.jpg",
+        "lang": "HI",
+        "popularity": 4.0
       }
     ],
     "hollywood": [
-      {
-        "id": 1177369,
-        "title": "The Legend of Zelda",
-        "video_key": "yW3DHx51x-o",
-        "video_title": "Official Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-12-22",
-        "published_date": "22 Dec 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
-        "lang": "EN",
-        "popularity": 33.8
-      },
       {
         "id": 1260649,
         "title": "Jumanji: Open World",
@@ -192,7 +204,7 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/SLiWA0DIMQw/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 92.7
+        "popularity": 131.7
       },
       {
         "id": 1492198,
@@ -204,7 +216,7 @@
         "published_date": "30 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/kHU6xA3l_Fw/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 15.8
+        "popularity": 25.3
       },
       {
         "id": 1381273,
@@ -240,7 +252,7 @@
         "published_date": "16 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/tLdpJLVaVRQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 36.8
+        "popularity": 42.9
       },
       {
         "id": 940009,
@@ -252,7 +264,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/oAmCTknTA6I/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 192.3
+        "popularity": 179.6
       },
       {
         "id": 1391239,
@@ -276,7 +288,7 @@
         "published_date": "6 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/fJH-wfSXnWg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 179.5
+        "popularity": 196.9
       },
       {
         "id": 1515392,
@@ -288,7 +300,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 58.7
+        "popularity": 52.8
       },
       {
         "id": 1538497,
@@ -300,7 +312,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9ke5KSOUl-U/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 38.8
+        "popularity": 40.4
       },
       {
         "id": 1300926,
@@ -312,7 +324,7 @@
         "published_date": "4 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/FjYzudbOzlY/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 47.4
+        "popularity": 47.9
       },
       {
         "id": 1137888,
@@ -324,7 +336,7 @@
         "published_date": "2 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/PEVkJHLq4rQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 51.9
+        "popularity": 58.0
       },
       {
         "id": 1170608,
@@ -336,7 +348,7 @@
         "published_date": "27 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 344.6
+        "popularity": 329.9
       },
       {
         "id": 1286656,
@@ -348,7 +360,19 @@
         "published_date": "22 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/jq5oCjhQtIc/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 72.8
+        "popularity": 70.6
+      },
+      {
+        "id": 1562642,
+        "title": "Ghost Soldier",
+        "video_key": "UKaWzMf9Ybc",
+        "video_title": "New Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-10-14",
+        "published_date": "14 Oct 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/UKaWzMf9Ybc/hqdefault.jpg",
+        "lang": "EN",
+        "popularity": 55.5
       }
     ],
     "south_indian": [
@@ -389,18 +413,6 @@
         "popularity": 3.3
       },
       {
-        "id": 1504729,
-        "title": "Athimanoharam",
-        "video_key": "OE0tIlx6smE",
-        "video_title": "Official Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-12-17",
-        "published_date": "17 Dec 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/OE0tIlx6smE/hqdefault.jpg",
-        "lang": "ML",
-        "popularity": 10.1
-      },
-      {
         "id": 1318314,
         "title": "Irandu Vaanam",
         "video_key": "elf-RA_WuOM",
@@ -410,7 +422,19 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/elf-RA_WuOM/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 4.0
+        "popularity": 12.8
+      },
+      {
+        "id": 1504729,
+        "title": "Athimanoharam",
+        "video_key": "OE0tIlx6smE",
+        "video_title": "Official Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-17",
+        "published_date": "17 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/OE0tIlx6smE/hqdefault.jpg",
+        "lang": "ML",
+        "popularity": 12.5
       },
       {
         "id": 1654912,
@@ -422,7 +446,7 @@
         "published_date": "16 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/2Fb1IePIEGU/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 7.7
+        "popularity": 8.2
       },
       {
         "id": 1770836,
@@ -434,7 +458,7 @@
         "published_date": "15 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/owOPbqtsltU/hqdefault.jpg",
         "lang": "KN",
-        "popularity": 5.1
+        "popularity": 5.0
       },
       {
         "id": 1713187,
@@ -446,7 +470,7 @@
         "published_date": "10 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/KueirYhyjBU/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 6.8
+        "popularity": 15.3
       },
       {
         "id": 1733518,
@@ -458,7 +482,7 @@
         "published_date": "9 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/0PT0kKtYqvg/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 9.9
+        "popularity": 9.2
       },
       {
         "id": 1704200,
@@ -470,7 +494,7 @@
         "published_date": "3 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/xWoUyZ1ZnKM/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 11.6
+        "popularity": 13.7
       },
       {
         "id": 1402181,
@@ -482,7 +506,7 @@
         "published_date": "2 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/1Zydh3CSMYA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 29.2
+        "popularity": 31.9
       },
       {
         "id": 1503283,
@@ -506,7 +530,7 @@
         "published_date": "27 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/RpjvbsqyUUQ/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 5.0
+        "popularity": 4.7
       },
       {
         "id": 1395627,
@@ -518,7 +542,7 @@
         "published_date": "26 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 12.0
+        "popularity": 22.3
       },
       {
         "id": 1713050,
@@ -530,23 +554,10 @@
         "published_date": "26 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/cRLn0QiWoxY/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 4.4
+        "popularity": 4.2
       }
     ],
     "hindi_dubbed": [
-      {
-        "id": 1177369,
-        "title": "The Legend of Zelda",
-        "video_key": "yW3DHx51x-o",
-        "video_title": "Official Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-12-22",
-        "published_date": "22 Dec 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
-        "lang": "EN",
-        "popularity": 33.8,
-        "hindi_dubbed": true
-      },
       {
         "id": 1402181,
         "title": "Scene",
@@ -557,7 +568,7 @@
         "published_date": "2 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/1Zydh3CSMYA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 29.2,
+        "popularity": 31.9,
         "hindi_dubbed": true
       },
       {
@@ -570,7 +581,7 @@
         "published_date": "27 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/RpjvbsqyUUQ/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 5.0,
+        "popularity": 4.7,
         "hindi_dubbed": true
       },
       {
@@ -583,7 +594,7 @@
         "published_date": "26 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 12.0,
+        "popularity": 22.3,
         "hindi_dubbed": true
       },
       {
@@ -609,7 +620,7 @@
         "published_date": "14 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6ov8KjUENv0/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 30.3,
+        "popularity": 28.0,
         "hindi_dubbed": true
       },
       {
@@ -622,7 +633,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/oAmCTknTA6I/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 192.3,
+        "popularity": 179.6,
         "hindi_dubbed": true
       },
       {
@@ -635,7 +646,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 58.7,
+        "popularity": 52.8,
         "hindi_dubbed": true
       },
       {
@@ -648,7 +659,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9ke5KSOUl-U/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 38.8,
+        "popularity": 40.4,
         "hindi_dubbed": true
       },
       {
@@ -661,7 +672,7 @@
         "published_date": "4 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/FjYzudbOzlY/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 47.4,
+        "popularity": 47.9,
         "hindi_dubbed": true
       },
       {
@@ -674,7 +685,7 @@
         "published_date": "2 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/PEVkJHLq4rQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 51.9,
+        "popularity": 58.0,
         "hindi_dubbed": true
       },
       {
@@ -687,7 +698,7 @@
         "published_date": "27 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 344.6,
+        "popularity": 329.9,
         "hindi_dubbed": true
       },
       {
@@ -700,7 +711,7 @@
         "published_date": "23 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6Xk1XvhUGPM/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 3.2,
+        "popularity": 2.7,
         "hindi_dubbed": true
       },
       {
@@ -713,7 +724,7 @@
         "published_date": "14 Sep 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9NwfsabL4js/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 6.5,
+        "popularity": 6.6,
         "hindi_dubbed": true
       },
       {
@@ -726,7 +737,20 @@
         "published_date": "3 Sep 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9CKu3WoMYCg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 31.7,
+        "popularity": 34.1,
+        "hindi_dubbed": true
+      },
+      {
+        "id": 645708,
+        "title": "Dragon",
+        "video_key": "FlOzIM7Yov4",
+        "video_title": "Dragon Glimpse - Telugu | NTR | Anil Kapoor | Rukmini Vasanth | Ravi Basrur | Prashanth Neel",
+        "trailer_type": "TEASER",
+        "published_iso": "2026-05-22",
+        "published_date": "22 May 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/FlOzIM7Yov4/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 8.1,
         "hindi_dubbed": true
       }
     ]
