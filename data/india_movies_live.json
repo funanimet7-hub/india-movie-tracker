@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "region": "IN",
-  "updated_at_iso": "2026-12-26T06:04:54+05:30",
-  "updated_label": "26 Dec, 06:04 AM IST",
+  "updated_at_iso": "2026-12-27T06:02:52+05:30",
+  "updated_label": "27 Dec, 06:02 AM IST",
   "counts": {
     "in_theatres": 15,
     "released": 15,
-    "upcoming": 10,
+    "upcoming": 9,
     "ott_releases": 15
   },
   "highlights": [
@@ -21,7 +21,7 @@
       "digital_date": "",
       "date_verified_in": true,
       "lang": "EN",
-      "poster_path": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "rating": 6.6,
       "ott_platforms": [],
@@ -29,31 +29,30 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 1204.2
+      "popularity": 1120.1
     },
     {
-      "id": 1437696,
-      "title": "Fatherland",
-      "status": "RELEASED",
-      "category": "OTT",
-      "date": "25 Dec",
-      "release_date_iso": "2026-12-25",
-      "theatrical_date": "2026-12-25",
+      "id": 1395627,
+      "title": "Vrushakarma",
+      "status": "NOW IN THEATRES",
+      "category": "THEATRICAL",
+      "date": "4 Dec",
+      "release_date_iso": "2026-12-04",
+      "theatrical_date": "2026-12-04",
       "digital_date": "2026-12-25",
       "date_verified_in": true,
-      "lang": "EN",
-      "poster_path": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-      "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "rating": 7.0,
+      "lang": "TE",
+      "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "rating": 6.3,
       "ott_platforms": [
-        "MUBI",
-        "MUBI Amazon Channel"
+        "Zee5"
       ],
-      "platform": "MUBI, MUBI Amazon Channel",
+      "platform": "Zee5",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 15.5
+      "popularity": 22.3
     },
     {
       "id": 1260649,
@@ -68,13 +67,37 @@
       "lang": "EN",
       "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "rating": 7.8,
+      "rating": 7.3,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "SLiWA0DIMQw",
       "trailer_date": "2026-12-17",
       "date_history": [],
-      "popularity": 92.7
+      "popularity": 131.7
+    },
+    {
+      "id": 1437696,
+      "title": "Fatherland",
+      "status": "RELEASED",
+      "category": "OTT",
+      "date": "25 Dec",
+      "release_date_iso": "2026-12-25",
+      "theatrical_date": "2026-12-25",
+      "digital_date": "2026-12-25",
+      "date_verified_in": true,
+      "lang": "EN",
+      "poster_path": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "rating": 7.1,
+      "ott_platforms": [
+        "MUBI",
+        "MUBI Amazon Channel"
+      ],
+      "platform": "MUBI, MUBI Amazon Channel",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [],
+      "popularity": 21.8
     },
     {
       "id": 1170608,
@@ -95,30 +118,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 344.6
-    },
-    {
-      "id": 1395627,
-      "title": "Vrushakarma",
-      "status": "NOW IN THEATRES",
-      "category": "THEATRICAL",
-      "date": "4 Dec",
-      "release_date_iso": "2026-12-04",
-      "theatrical_date": "2026-12-04",
-      "digital_date": "2026-12-25",
-      "date_verified_in": true,
-      "lang": "TE",
-      "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-      "rating": 6.5,
-      "ott_platforms": [
-        "Zee5"
-      ],
-      "platform": "Zee5",
-      "trailer_key": "",
-      "trailer_date": "",
-      "date_history": [],
-      "popularity": 12.0
+      "popularity": 329.9
     },
     {
       "id": 1300926,
@@ -139,7 +139,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 47.4
+      "popularity": 47.9
     },
     {
       "id": 1318314,
@@ -160,7 +160,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 4.0
+      "popularity": 12.8
     },
     {
       "id": 1457866,
@@ -183,7 +183,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 179.5
+      "popularity": 196.9
     },
     {
       "id": 1322273,
@@ -198,13 +198,15 @@
       "lang": "TE",
       "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
       "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-      "rating": 9.3,
-      "ott_platforms": [],
-      "platform": "",
+      "rating": 8.9,
+      "ott_platforms": [
+        "Netflix"
+      ],
+      "platform": "Netflix",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 7.7
+      "popularity": 19.5
     },
     {
       "id": 1492198,
@@ -225,7 +227,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 15.8
+      "popularity": 25.3
     },
     {
       "id": 1145110,
@@ -240,34 +242,36 @@
       "lang": "HI",
       "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "rating": 7.0,
+      "rating": 5.6,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "6AEju7_sZxg",
       "trailer_date": "2026-12-16",
       "date_history": [],
-      "popularity": 140.7
+      "popularity": 169.4
     },
     {
-      "id": 1533928,
-      "title": "Bachelor Party D'eux",
+      "id": 1179380,
+      "title": "Cosmic Samson",
       "status": "NOW IN THEATRES",
       "category": "THEATRICAL",
-      "date": "19 Nov",
-      "release_date_iso": "2026-11-19",
-      "theatrical_date": "2026-11-19",
+      "date": "27 Nov",
+      "release_date_iso": "2026-11-27",
+      "theatrical_date": "2026-11-27",
       "digital_date": "2026-12-25",
       "date_verified_in": true,
       "lang": "ML",
-      "poster_path": "/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
-      "overview": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path.",
-      "rating": 7.0,
-      "ott_platforms": [],
-      "platform": "",
+      "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "overview": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
+      "rating": 6.4,
+      "ott_platforms": [
+        "Netflix"
+      ],
+      "platform": "Netflix",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 5.8
+      "popularity": 8.5
     }
   ],
   "sections": {
@@ -283,7 +287,7 @@
         "digital_date": "",
         "date_verified_in": true,
         "lang": "EN",
-        "poster_path": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+        "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "rating": 6.6,
         "ott_platforms": [],
@@ -291,7 +295,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 1204.2
+        "popularity": 1120.1
       },
       {
         "id": 1170608,
@@ -312,7 +316,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 344.6
+        "popularity": 329.9
       },
       {
         "id": 1457866,
@@ -335,7 +339,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 179.5
+        "popularity": 196.9
       },
       {
         "id": 1145110,
@@ -350,13 +354,13 @@
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "rating": 7.0,
+        "rating": 5.6,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "6AEju7_sZxg",
         "trailer_date": "2026-12-16",
         "date_history": [],
-        "popularity": 140.7
+        "popularity": 169.4
       },
       {
         "id": 1300968,
@@ -377,7 +381,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 117.5
+        "popularity": 117.1
       },
       {
         "id": 1765072,
@@ -392,13 +396,13 @@
         "lang": "EN",
         "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
         "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-        "rating": 8.3,
+        "rating": 8.2,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 60.6
+        "popularity": 60.5
       },
       {
         "id": 1585239,
@@ -413,13 +417,13 @@
         "lang": "EN",
         "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
         "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "rating": 7.9,
+        "rating": 7.8,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 54.6
+        "popularity": 56.2
       },
       {
         "id": 1381273,
@@ -440,7 +444,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 44.3
+        "popularity": 40.8
       },
       {
         "id": 1381071,
@@ -455,13 +459,13 @@
         "lang": "JA",
         "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
         "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-        "rating": 7.7,
+        "rating": 7.6,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 36.8
+        "popularity": 34.6
       },
       {
         "id": 1400336,
@@ -482,7 +486,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 31.7
+        "popularity": 34.1
       },
       {
         "id": 1384528,
@@ -505,28 +509,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 30.3
-      },
-      {
-        "id": 1619638,
-        "title": "Idupu Kayitham",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "11 Dec",
-        "release_date_iso": "2026-12-11",
-        "theatrical_date": "2026-12-11",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "TE",
-        "poster_path": "/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
-        "overview": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
-        "rating": 6.5,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 13.4
+        "popularity": 28.0
       },
       {
         "id": 1395627,
@@ -541,7 +524,7 @@
         "lang": "TE",
         "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.5,
+        "rating": 6.3,
         "ott_platforms": [
           "Zee5"
         ],
@@ -549,7 +532,51 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 12.0
+        "popularity": 22.3
+      },
+      {
+        "id": 1322273,
+        "title": "Aakasamlo Oka Tara",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "20 Nov",
+        "release_date_iso": "2026-11-20",
+        "theatrical_date": "2026-11-20",
+        "digital_date": "2026-12-25",
+        "date_verified_in": true,
+        "lang": "TE",
+        "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+        "rating": 8.9,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 19.5
+      },
+      {
+        "id": 1713187,
+        "title": "Thagappan",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "24 Dec",
+        "release_date_iso": "2026-12-24",
+        "theatrical_date": "2026-12-24",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "TA",
+        "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+        "overview": "",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 15.3
       },
       {
         "id": 1704200,
@@ -572,28 +599,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 11.6
-      },
-      {
-        "id": 1489396,
-        "title": "Eetha",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "4 Dec",
-        "release_date_iso": "2026-12-04",
-        "theatrical_date": "2026-12-04",
-        "digital_date": "2027-01-29",
-        "date_verified_in": true,
-        "lang": "HI",
-        "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
-        "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
-        "rating": 6.5,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 10.4
+        "popularity": 13.7
       }
     ],
     "released": [
@@ -610,7 +616,7 @@
         "lang": "EN",
         "poster_path": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
         "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "rating": 7.0,
+        "rating": 7.1,
         "ott_platforms": [
           "MUBI",
           "MUBI Amazon Channel"
@@ -619,7 +625,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.5
+        "popularity": 21.8
       },
       {
         "id": 1318314,
@@ -640,7 +646,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.0
+        "popularity": 12.8
       },
       {
         "id": 1145110,
@@ -655,17 +661,17 @@
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "rating": 7.0,
+        "rating": 5.6,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "6AEju7_sZxg",
         "trailer_date": "2026-12-16",
         "date_history": [],
-        "popularity": 140.7
+        "popularity": 169.4
       },
       {
-        "id": 1504729,
-        "title": "Athimanoharam",
+        "id": 1713187,
+        "title": "Thagappan",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
         "date": "24 Dec",
@@ -673,16 +679,16 @@
         "theatrical_date": "2026-12-24",
         "digital_date": "",
         "date_verified_in": true,
-        "lang": "ML",
-        "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
-        "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-        "rating": 7.0,
+        "lang": "TA",
+        "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+        "overview": "",
+        "rating": 0.0,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 10.1
+        "popularity": 15.3
       },
       {
         "id": 1395907,
@@ -705,11 +711,11 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 10.0
+        "popularity": 14.0
       },
       {
-        "id": 1713187,
-        "title": "Thagappan",
+        "id": 1504729,
+        "title": "Athimanoharam",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
         "date": "24 Dec",
@@ -717,16 +723,16 @@
         "theatrical_date": "2026-12-24",
         "digital_date": "",
         "date_verified_in": true,
-        "lang": "TA",
-        "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
-        "overview": "",
-        "rating": 0.0,
+        "lang": "ML",
+        "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+        "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+        "rating": 7.0,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.8
+        "popularity": 12.5
       },
       {
         "id": 1306500,
@@ -747,7 +753,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.6
+        "popularity": 6.6
       },
       {
         "id": 1494621,
@@ -768,7 +774,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.1
+        "popularity": 5.7
       },
       {
         "id": 1170608,
@@ -789,7 +795,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 344.6
+        "popularity": 329.9
       },
       {
         "id": 1675315,
@@ -823,7 +829,7 @@
         "digital_date": "",
         "date_verified_in": true,
         "lang": "EN",
-        "poster_path": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+        "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "rating": 6.6,
         "ott_platforms": [],
@@ -831,7 +837,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 1204.2
+        "popularity": 1120.1
       },
       {
         "id": 1417487,
@@ -846,7 +852,7 @@
         "lang": "HI",
         "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
         "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-        "rating": 4.4,
+        "rating": 4.5,
         "ott_platforms": [
           "Netflix"
         ],
@@ -854,7 +860,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 40.1
+        "popularity": 35.7
       },
       {
         "id": 1585239,
@@ -869,13 +875,13 @@
         "lang": "EN",
         "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
         "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "rating": 7.9,
+        "rating": 7.8,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 54.6
+        "popularity": 56.2
       },
       {
         "id": 1619638,
@@ -899,25 +905,27 @@
         "popularity": 13.4
       },
       {
-        "id": 1876429,
-        "title": "Amba",
+        "id": 1395627,
+        "title": "Vrushakarma",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
-        "date": "11 Dec",
-        "release_date_iso": "2026-12-11",
-        "theatrical_date": "2026-12-11",
-        "digital_date": "",
+        "date": "4 Dec",
+        "release_date_iso": "2026-12-04",
+        "theatrical_date": "2026-12-04",
+        "digital_date": "2026-12-25",
         "date_verified_in": true,
-        "lang": "GU",
-        "poster_path": "/6jN7RmLf6j3BRD15mGGN2p9e3tW.jpg",
-        "overview": "Amba explores the spiritual bond between Amba, daughter of Gir, and Vanraj, the jungle's sovereign. As an international filmmaker uncovers Gir's secrets, a Forest Officer leads him on an emotional journey of human-wildlife harmony.",
-        "rating": 0.0,
-        "ott_platforms": [],
-        "platform": "",
+        "lang": "TE",
+        "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+        "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+        "rating": 6.3,
+        "ott_platforms": [
+          "Zee5"
+        ],
+        "platform": "Zee5",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 3.9
+        "popularity": 22.3
       }
     ],
     "upcoming": [
@@ -934,13 +942,13 @@
         "lang": "EN",
         "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
         "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "rating": 7.8,
+        "rating": 7.3,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "SLiWA0DIMQw",
         "trailer_date": "2026-12-17",
         "date_history": [],
-        "popularity": 92.7
+        "popularity": 131.7
       },
       {
         "id": 1300926,
@@ -961,7 +969,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 47.4
+        "popularity": 47.9
       },
       {
         "id": 1492198,
@@ -982,7 +990,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.8
+        "popularity": 25.3
       },
       {
         "id": 1214368,
@@ -1003,28 +1011,7 @@
         "trailer_key": "lb8FebGKTIg",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 11.3
-      },
-      {
-        "id": 1533741,
-        "title": "Kaaka",
-        "status": "UPCOMING",
-        "category": "THEATRICAL",
-        "date": "13 Jan",
-        "release_date_iso": "2027-01-13",
-        "theatrical_date": "2027-01-13",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "TE",
-        "poster_path": "/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
-        "overview": "",
-        "rating": 0.0,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 4.0
+        "popularity": 11.1
       },
       {
         "id": 1391239,
@@ -1039,13 +1026,13 @@
         "lang": "EN",
         "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
         "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-        "rating": 6.7,
+        "rating": 6.8,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 22.5
+        "popularity": 26.7
       },
       {
         "id": 1770836,
@@ -1066,7 +1053,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.1
+        "popularity": 5.0
       },
       {
         "id": 1384758,
@@ -1087,7 +1074,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 13.6
+        "popularity": 15.2
       },
       {
         "id": 1147572,
@@ -1108,12 +1095,12 @@
         "trailer_key": "rUDxKRL2MPU",
         "trailer_date": "2026-12-15",
         "date_history": [],
-        "popularity": 14.0
+        "popularity": 16.6
       },
       {
         "id": 1288438,
         "title": "Godzilla x Kong: Supernova",
-        "status": "RELEASE DATE ANNOUNCED",
+        "status": "UPCOMING",
         "category": "THEATRICAL",
         "date": "26 Mar",
         "release_date_iso": "2027-03-26",
@@ -1129,34 +1116,10 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 9.9
+        "popularity": 11.1
       }
     ],
     "ott_releases": [
-      {
-        "id": 1437696,
-        "title": "Fatherland",
-        "status": "RELEASED",
-        "category": "OTT",
-        "date": "25 Dec",
-        "release_date_iso": "2026-12-25",
-        "theatrical_date": "2026-12-25",
-        "digital_date": "2026-12-25",
-        "date_verified_in": true,
-        "lang": "EN",
-        "poster_path": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-        "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "rating": 7.0,
-        "ott_platforms": [
-          "MUBI",
-          "MUBI Amazon Channel"
-        ],
-        "platform": "MUBI, MUBI Amazon Channel",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 15.5
-      },
       {
         "id": 1395627,
         "title": "Vrushakarma",
@@ -1170,7 +1133,7 @@
         "lang": "TE",
         "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.5,
+        "rating": 6.3,
         "ott_platforms": [
           "Zee5"
         ],
@@ -1178,7 +1141,31 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 12.0
+        "popularity": 22.3
+      },
+      {
+        "id": 1437696,
+        "title": "Fatherland",
+        "status": "RELEASED",
+        "category": "OTT",
+        "date": "25 Dec",
+        "release_date_iso": "2026-12-25",
+        "theatrical_date": "2026-12-25",
+        "digital_date": "2026-12-25",
+        "date_verified_in": true,
+        "lang": "EN",
+        "poster_path": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+        "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+        "rating": 7.1,
+        "ott_platforms": [
+          "MUBI",
+          "MUBI Amazon Channel"
+        ],
+        "platform": "MUBI, MUBI Amazon Channel",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 21.8
       },
       {
         "id": 1322273,
@@ -1193,34 +1180,15 @@
         "lang": "TE",
         "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
         "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "rating": 9.3,
-        "ott_platforms": [],
-        "platform": "",
+        "rating": 8.9,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 7.7
-      },
-      {
-        "id": 1533928,
-        "title": "Bachelor Party D'eux",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "19 Nov",
-        "release_date_iso": "2026-11-19",
-        "theatrical_date": "2026-11-19",
-        "digital_date": "2026-12-25",
-        "date_verified_in": true,
-        "lang": "ML",
-        "poster_path": "/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
-        "overview": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path.",
-        "rating": 7.0,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 5.8
+        "popularity": 19.5
       },
       {
         "id": 1179380,
@@ -1235,28 +1203,7 @@
         "lang": "ML",
         "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
         "overview": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
-        "rating": 6.9,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 4.3
-      },
-      {
-        "id": 1704200,
-        "title": "Hail Mary",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "26 Nov",
-        "release_date_iso": "2026-11-26",
-        "theatrical_date": "2026-11-26",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "ML",
-        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "rating": 7.0,
+        "rating": 6.4,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1264,7 +1211,30 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 11.6
+        "popularity": 8.5
+      },
+      {
+        "id": 1533928,
+        "title": "Bachelor Party D'eux",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "19 Nov",
+        "release_date_iso": "2026-11-19",
+        "theatrical_date": "2026-11-19",
+        "digital_date": "2026-12-25",
+        "date_verified_in": true,
+        "lang": "ML",
+        "poster_path": "/l6vgYddcWa76ZnRmVBLEwXfbMiu.jpg",
+        "overview": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path.",
+        "rating": 7.5,
+        "ott_platforms": [
+          "Zee5"
+        ],
+        "platform": "Zee5",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 7.7
       },
       {
         "id": 1395907,
@@ -1287,7 +1257,77 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 10.0
+        "popularity": 14.0
+      },
+      {
+        "id": 1704200,
+        "title": "Hail Mary",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "26 Nov",
+        "release_date_iso": "2026-11-26",
+        "theatrical_date": "2026-11-26",
+        "digital_date": "2026-12-24",
+        "date_verified_in": true,
+        "lang": "ML",
+        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+        "rating": 7.0,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 13.7
+      },
+      {
+        "id": 1475799,
+        "title": "Haiwaan",
+        "status": "OTT RELEASE",
+        "category": "OTT",
+        "date": "24 Dec",
+        "release_date_iso": "2026-12-24",
+        "theatrical_date": "2026-09-11",
+        "digital_date": "2026-12-24",
+        "date_verified_in": true,
+        "lang": "HI",
+        "poster_path": "/sPlCu6R8DHEld8dtOQXFOobnmTK.jpg",
+        "overview": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
+        "rating": 4.0,
+        "ott_platforms": [
+          "Sony Liv",
+          "Sonyliv Amazon Channel"
+        ],
+        "platform": "Sony Liv, Sonyliv Amazon Channel",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 6.7
+      },
+      {
+        "id": 1202167,
+        "title": "Nakhrewaalii",
+        "status": "OTT RELEASE",
+        "category": "OTT",
+        "date": "24 Dec",
+        "release_date_iso": "2026-12-24",
+        "theatrical_date": "2026-10-30",
+        "digital_date": "2026-12-24",
+        "date_verified_in": true,
+        "lang": "HI",
+        "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+        "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+        "rating": 0.0,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 4.0
       },
       {
         "id": 1244547,
@@ -1308,30 +1348,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.9
-      },
-      {
-        "id": 1475799,
-        "title": "Haiwaan",
-        "status": "OTT RELEASE",
-        "category": "OTT",
-        "date": "24 Dec",
-        "release_date_iso": "2026-12-24",
-        "theatrical_date": "2026-09-11",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "HI",
-        "poster_path": "/sPlCu6R8DHEld8dtOQXFOobnmTK.jpg",
-        "overview": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
-        "rating": 4.0,
-        "ott_platforms": [
-          "Sonyliv Amazon Channel"
-        ],
-        "platform": "Sonyliv Amazon Channel",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 4.1
+        "popularity": 3.9
       },
       {
         "id": 1457866,
@@ -1354,7 +1371,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 179.5
+        "popularity": 196.9
       },
       {
         "id": 1772549,
@@ -1377,7 +1394,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 9.8
+        "popularity": 9.7
       },
       {
         "id": 1649866,
@@ -1398,7 +1415,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.5
+        "popularity": 4.4
       },
       {
         "id": 1384528,
@@ -1421,7 +1438,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 30.3
+        "popularity": 28.0
       },
       {
         "id": 1375156,
@@ -1444,30 +1461,7 @@
         "trailer_key": "_OoRiGvO02s",
         "trailer_date": "2026-12-17",
         "date_history": [],
-        "popularity": 17.1
-      },
-      {
-        "id": 1540824,
-        "title": "Sathyavan Savithiri",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "20 Nov",
-        "release_date_iso": "2026-11-20",
-        "theatrical_date": "2026-11-20",
-        "digital_date": "2026-12-18",
-        "date_verified_in": true,
-        "lang": "TA",
-        "poster_path": "/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-        "overview": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown.",
-        "rating": 8.0,
-        "ott_platforms": [
-          "Zee5"
-        ],
-        "platform": "Zee5",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 5.5
+        "popularity": 14.6
       }
     ]
   },
