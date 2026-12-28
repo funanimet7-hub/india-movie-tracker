@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "region": "IN",
-  "updated_at_iso": "2026-12-27T06:02:52+05:30",
-  "updated_label": "27 Dec, 06:02 AM IST",
+  "updated_at_iso": "2026-12-28T06:05:45+05:30",
+  "updated_label": "28 Dec, 06:05 AM IST",
   "counts": {
     "in_theatres": 15,
     "released": 15,
@@ -29,30 +29,30 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 1120.1
+      "popularity": 1070.7
     },
     {
-      "id": 1395627,
-      "title": "Vrushakarma",
+      "id": 1322273,
+      "title": "Aakasamlo Oka Tara",
       "status": "NOW IN THEATRES",
       "category": "THEATRICAL",
-      "date": "4 Dec",
-      "release_date_iso": "2026-12-04",
-      "theatrical_date": "2026-12-04",
+      "date": "20 Nov",
+      "release_date_iso": "2026-11-20",
+      "theatrical_date": "2026-11-20",
       "digital_date": "2026-12-25",
       "date_verified_in": true,
       "lang": "TE",
-      "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-      "rating": 6.3,
+      "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "rating": 8.1,
       "ott_platforms": [
-        "Zee5"
+        "Netflix"
       ],
-      "platform": "Zee5",
-      "trailer_key": "",
-      "trailer_date": "",
+      "platform": "Netflix",
+      "trailer_key": "qeKB7vEpcM8",
+      "trailer_date": "2026-12-25",
       "date_history": [],
-      "popularity": 22.3
+      "popularity": 33.6
     },
     {
       "id": 1260649,
@@ -67,13 +67,55 @@
       "lang": "EN",
       "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "rating": 7.3,
+      "rating": 7.1,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "SLiWA0DIMQw",
       "trailer_date": "2026-12-17",
       "date_history": [],
-      "popularity": 131.7
+      "popularity": 164.1
+    },
+    {
+      "id": 1318314,
+      "title": "Irandu Vaanam",
+      "status": "NOW IN THEATRES",
+      "category": "THEATRICAL",
+      "date": "25 Dec",
+      "release_date_iso": "2026-12-25",
+      "theatrical_date": "2026-12-25",
+      "digital_date": "",
+      "date_verified_in": true,
+      "lang": "TA",
+      "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+      "rating": 0.0,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [],
+      "popularity": 34.5
+    },
+    {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "status": "NOW IN THEATRES",
+      "category": "THEATRICAL",
+      "date": "18 Dec",
+      "release_date_iso": "2026-12-18",
+      "theatrical_date": "2026-12-18",
+      "digital_date": "",
+      "date_verified_in": true,
+      "lang": "EN",
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspirac...",
+      "rating": 7.4,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [],
+      "popularity": 324.5
     },
     {
       "id": 1437696,
@@ -97,28 +139,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 21.8
-    },
-    {
-      "id": 1170608,
-      "title": "Dune: Part Three",
-      "status": "NOW IN THEATRES",
-      "category": "THEATRICAL",
-      "date": "18 Dec",
-      "release_date_iso": "2026-12-18",
-      "theatrical_date": "2026-12-18",
-      "digital_date": "",
-      "date_verified_in": true,
-      "lang": "EN",
-      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspirac...",
-      "rating": 7.4,
-      "ott_platforms": [],
-      "platform": "",
-      "trailer_key": "",
-      "trailer_date": "",
-      "date_history": [],
-      "popularity": 329.9
+      "popularity": 26.7
     },
     {
       "id": 1300926,
@@ -133,34 +154,13 @@
       "lang": "EN",
       "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "rating": 7.4,
+      "rating": 6.9,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 47.9
-    },
-    {
-      "id": 1318314,
-      "title": "Irandu Vaanam",
-      "status": "NOW IN THEATRES",
-      "category": "THEATRICAL",
-      "date": "25 Dec",
-      "release_date_iso": "2026-12-25",
-      "theatrical_date": "2026-12-25",
-      "digital_date": "",
-      "date_verified_in": true,
-      "lang": "TA",
-      "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
-      "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "rating": 0.0,
-      "ott_platforms": [],
-      "platform": "",
-      "trailer_key": "",
-      "trailer_date": "",
-      "date_history": [],
-      "popularity": 12.8
+      "popularity": 49.0
     },
     {
       "id": 1457866,
@@ -175,7 +175,7 @@
       "lang": "EN",
       "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "rating": 7.4,
+      "rating": 7.3,
       "ott_platforms": [
         "Netflix"
       ],
@@ -183,30 +183,30 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 196.9
+      "popularity": 221.3
     },
     {
-      "id": 1322273,
-      "title": "Aakasamlo Oka Tara",
+      "id": 1395627,
+      "title": "Vrushakarma",
       "status": "NOW IN THEATRES",
       "category": "THEATRICAL",
-      "date": "20 Nov",
-      "release_date_iso": "2026-11-20",
-      "theatrical_date": "2026-11-20",
+      "date": "4 Dec",
+      "release_date_iso": "2026-12-04",
+      "theatrical_date": "2026-12-04",
       "digital_date": "2026-12-25",
       "date_verified_in": true,
       "lang": "TE",
-      "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-      "rating": 8.9,
+      "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "rating": 7.2,
       "ott_platforms": [
-        "Netflix"
+        "Zee5"
       ],
-      "platform": "Netflix",
+      "platform": "Zee5",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 19.5
+      "popularity": 25.0
     },
     {
       "id": 1492198,
@@ -221,13 +221,34 @@
       "lang": "EN",
       "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five...",
-      "rating": 6.3,
+      "rating": 7.2,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 25.3
+      "popularity": 21.6
+    },
+    {
+      "id": 1443139,
+      "title": "Reality",
+      "status": "NOW IN THEATRES",
+      "category": "THEATRICAL",
+      "date": "25 Dec",
+      "release_date_iso": "2026-12-25",
+      "theatrical_date": "2026-12-25",
+      "digital_date": "",
+      "date_verified_in": true,
+      "lang": "TE",
+      "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
+      "overview": "",
+      "rating": 6.0,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [],
+      "popularity": 4.6
     },
     {
       "id": 1145110,
@@ -241,37 +262,14 @@
       "date_verified_in": true,
       "lang": "HI",
       "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "rating": 5.6,
+      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
+      "rating": 5.9,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "6AEju7_sZxg",
       "trailer_date": "2026-12-16",
       "date_history": [],
-      "popularity": 169.4
-    },
-    {
-      "id": 1179380,
-      "title": "Cosmic Samson",
-      "status": "NOW IN THEATRES",
-      "category": "THEATRICAL",
-      "date": "27 Nov",
-      "release_date_iso": "2026-11-27",
-      "theatrical_date": "2026-11-27",
-      "digital_date": "2026-12-25",
-      "date_verified_in": true,
-      "lang": "ML",
-      "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
-      "overview": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
-      "rating": 6.4,
-      "ott_platforms": [
-        "Netflix"
-      ],
-      "platform": "Netflix",
-      "trailer_key": "",
-      "trailer_date": "",
-      "date_history": [],
-      "popularity": 8.5
+      "popularity": 180.8
     }
   ],
   "sections": {
@@ -295,7 +293,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 1120.1
+        "popularity": 1070.7
       },
       {
         "id": 1170608,
@@ -316,7 +314,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 329.9
+        "popularity": 324.5
       },
       {
         "id": 1457866,
@@ -331,7 +329,7 @@
         "lang": "EN",
         "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
         "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-        "rating": 7.4,
+        "rating": 7.3,
         "ott_platforms": [
           "Netflix"
         ],
@@ -339,7 +337,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 196.9
+        "popularity": 221.3
       },
       {
         "id": 1145110,
@@ -353,14 +351,14 @@
         "date_verified_in": true,
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "rating": 5.6,
+        "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
+        "rating": 5.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "6AEju7_sZxg",
         "trailer_date": "2026-12-16",
         "date_history": [],
-        "popularity": 169.4
+        "popularity": 180.8
       },
       {
         "id": 1300968,
@@ -381,7 +379,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 117.1
+        "popularity": 124.4
       },
       {
         "id": 1765072,
@@ -394,7 +392,7 @@
         "digital_date": "",
         "date_verified_in": true,
         "lang": "EN",
-        "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+        "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
         "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
         "rating": 8.2,
         "ott_platforms": [],
@@ -402,7 +400,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 60.5
+        "popularity": 64.8
       },
       {
         "id": 1585239,
@@ -423,7 +421,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 56.2
+        "popularity": 59.3
       },
       {
         "id": 1381273,
@@ -444,7 +442,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 40.8
+        "popularity": 41.1
       },
       {
         "id": 1381071,
@@ -465,7 +463,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 34.6
+        "popularity": 37.1
       },
       {
         "id": 1400336,
@@ -480,59 +478,34 @@
         "lang": "EN",
         "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
         "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-        "rating": 7.0,
+        "rating": 6.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 34.1
+        "popularity": 35.7
       },
       {
-        "id": 1384528,
-        "title": "O.M: Operation Mole",
+        "id": 1318314,
+        "title": "Irandu Vaanam",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
-        "date": "20 Nov",
-        "release_date_iso": "2026-11-20",
-        "theatrical_date": "2026-11-20",
-        "digital_date": "2026-12-18",
+        "date": "25 Dec",
+        "release_date_iso": "2026-12-25",
+        "theatrical_date": "2026-12-25",
+        "digital_date": "",
         "date_verified_in": true,
         "lang": "TA",
-        "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-        "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
-        "rating": 7.6,
-        "ott_platforms": [
-          "Netflix"
-        ],
-        "platform": "Netflix",
+        "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+        "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 28.0
-      },
-      {
-        "id": 1395627,
-        "title": "Vrushakarma",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "4 Dec",
-        "release_date_iso": "2026-12-04",
-        "theatrical_date": "2026-12-04",
-        "digital_date": "2026-12-25",
-        "date_verified_in": true,
-        "lang": "TE",
-        "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-        "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.3,
-        "ott_platforms": [
-          "Zee5"
-        ],
-        "platform": "Zee5",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 22.3
+        "popularity": 34.5
       },
       {
         "id": 1322273,
@@ -547,7 +520,30 @@
         "lang": "TE",
         "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
         "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "rating": 8.9,
+        "rating": 8.1,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "qeKB7vEpcM8",
+        "trailer_date": "2026-12-25",
+        "date_history": [],
+        "popularity": 33.6
+      },
+      {
+        "id": 1384528,
+        "title": "O.M: Operation Mole",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "20 Nov",
+        "release_date_iso": "2026-11-20",
+        "theatrical_date": "2026-11-20",
+        "digital_date": "2026-12-18",
+        "date_verified_in": true,
+        "lang": "TA",
+        "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+        "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+        "rating": 7.5,
         "ott_platforms": [
           "Netflix"
         ],
@@ -555,7 +551,30 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 19.5
+        "popularity": 26.9
+      },
+      {
+        "id": 1395627,
+        "title": "Vrushakarma",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "4 Dec",
+        "release_date_iso": "2026-12-04",
+        "theatrical_date": "2026-12-04",
+        "digital_date": "2026-12-25",
+        "date_verified_in": true,
+        "lang": "TE",
+        "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+        "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+        "rating": 7.2,
+        "ott_platforms": [
+          "Zee5"
+        ],
+        "platform": "Zee5",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 25.0
       },
       {
         "id": 1713187,
@@ -576,33 +595,31 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.3
-      },
-      {
-        "id": 1704200,
-        "title": "Hail Mary",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "26 Nov",
-        "release_date_iso": "2026-11-26",
-        "theatrical_date": "2026-11-26",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "ML",
-        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "rating": 7.0,
-        "ott_platforms": [
-          "Netflix"
-        ],
-        "platform": "Netflix",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 13.7
+        "popularity": 19.7
       }
     ],
     "released": [
+      {
+        "id": 1318314,
+        "title": "Irandu Vaanam",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "25 Dec",
+        "release_date_iso": "2026-12-25",
+        "theatrical_date": "2026-12-25",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "TA",
+        "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+        "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 34.5
+      },
       {
         "id": 1437696,
         "title": "Fatherland",
@@ -625,11 +642,11 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 21.8
+        "popularity": 26.7
       },
       {
-        "id": 1318314,
-        "title": "Irandu Vaanam",
+        "id": 1443139,
+        "title": "Reality",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
         "date": "25 Dec",
@@ -637,16 +654,16 @@
         "theatrical_date": "2026-12-25",
         "digital_date": "",
         "date_verified_in": true,
-        "lang": "TA",
-        "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
-        "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-        "rating": 0.0,
+        "lang": "TE",
+        "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
+        "overview": "",
+        "rating": 6.0,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 12.8
+        "popularity": 4.6
       },
       {
         "id": 1145110,
@@ -660,14 +677,14 @@
         "date_verified_in": true,
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "rating": 5.6,
+        "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
+        "rating": 5.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "6AEju7_sZxg",
         "trailer_date": "2026-12-16",
         "date_history": [],
-        "popularity": 169.4
+        "popularity": 180.8
       },
       {
         "id": 1713187,
@@ -688,7 +705,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.3
+        "popularity": 19.7
       },
       {
         "id": 1395907,
@@ -711,7 +728,7 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 14.0
+        "popularity": 14.7
       },
       {
         "id": 1504729,
@@ -732,7 +749,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 12.5
+        "popularity": 12.9
       },
       {
         "id": 1306500,
@@ -753,7 +770,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.6
+        "popularity": 7.1
       },
       {
         "id": 1494621,
@@ -774,7 +791,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.7
+        "popularity": 6.0
       },
       {
         "id": 1170608,
@@ -795,7 +812,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 329.9
+        "popularity": 324.5
       },
       {
         "id": 1675315,
@@ -816,7 +833,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.6
+        "popularity": 5.5
       },
       {
         "id": 1003596,
@@ -837,7 +854,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 1120.1
+        "popularity": 1070.7
       },
       {
         "id": 1417487,
@@ -860,7 +877,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 35.7
+        "popularity": 33.3
       },
       {
         "id": 1585239,
@@ -881,7 +898,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 56.2
+        "popularity": 59.3
       },
       {
         "id": 1619638,
@@ -902,30 +919,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 13.4
-      },
-      {
-        "id": 1395627,
-        "title": "Vrushakarma",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "4 Dec",
-        "release_date_iso": "2026-12-04",
-        "theatrical_date": "2026-12-04",
-        "digital_date": "2026-12-25",
-        "date_verified_in": true,
-        "lang": "TE",
-        "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-        "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.3,
-        "ott_platforms": [
-          "Zee5"
-        ],
-        "platform": "Zee5",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 22.3
+        "popularity": 12.9
       }
     ],
     "upcoming": [
@@ -942,13 +936,13 @@
         "lang": "EN",
         "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
         "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "rating": 7.3,
+        "rating": 7.1,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "SLiWA0DIMQw",
         "trailer_date": "2026-12-17",
         "date_history": [],
-        "popularity": 131.7
+        "popularity": 164.1
       },
       {
         "id": 1300926,
@@ -963,13 +957,13 @@
         "lang": "EN",
         "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
         "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-        "rating": 7.4,
+        "rating": 6.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 47.9
+        "popularity": 49.0
       },
       {
         "id": 1492198,
@@ -984,13 +978,13 @@
         "lang": "EN",
         "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
         "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five...",
-        "rating": 6.3,
+        "rating": 7.2,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 25.3
+        "popularity": 21.6
       },
       {
         "id": 1214368,
@@ -1011,7 +1005,7 @@
         "trailer_key": "lb8FebGKTIg",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 11.1
+        "popularity": 9.4
       },
       {
         "id": 1391239,
@@ -1026,13 +1020,13 @@
         "lang": "EN",
         "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
         "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-        "rating": 6.8,
+        "rating": 6.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 26.7
+        "popularity": 28.3
       },
       {
         "id": 1770836,
@@ -1053,7 +1047,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.0
+        "popularity": 4.7
       },
       {
         "id": 1384758,
@@ -1074,7 +1068,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.2
+        "popularity": 14.9
       },
       {
         "id": 1147572,
@@ -1095,7 +1089,7 @@
         "trailer_key": "rUDxKRL2MPU",
         "trailer_date": "2026-12-15",
         "date_history": [],
-        "popularity": 16.6
+        "popularity": 15.3
       },
       {
         "id": 1288438,
@@ -1116,32 +1110,32 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 11.1
+        "popularity": 10.5
       }
     ],
     "ott_releases": [
       {
-        "id": 1395627,
-        "title": "Vrushakarma",
+        "id": 1322273,
+        "title": "Aakasamlo Oka Tara",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
-        "date": "4 Dec",
-        "release_date_iso": "2026-12-04",
-        "theatrical_date": "2026-12-04",
+        "date": "20 Nov",
+        "release_date_iso": "2026-11-20",
+        "theatrical_date": "2026-11-20",
         "digital_date": "2026-12-25",
         "date_verified_in": true,
         "lang": "TE",
-        "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-        "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.3,
+        "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+        "rating": 8.1,
         "ott_platforms": [
-          "Zee5"
+          "Netflix"
         ],
-        "platform": "Zee5",
-        "trailer_key": "",
-        "trailer_date": "",
+        "platform": "Netflix",
+        "trailer_key": "qeKB7vEpcM8",
+        "trailer_date": "2026-12-25",
         "date_history": [],
-        "popularity": 22.3
+        "popularity": 33.6
       },
       {
         "id": 1437696,
@@ -1165,30 +1159,30 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 21.8
+        "popularity": 26.7
       },
       {
-        "id": 1322273,
-        "title": "Aakasamlo Oka Tara",
+        "id": 1395627,
+        "title": "Vrushakarma",
         "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
-        "date": "20 Nov",
-        "release_date_iso": "2026-11-20",
-        "theatrical_date": "2026-11-20",
+        "date": "4 Dec",
+        "release_date_iso": "2026-12-04",
+        "theatrical_date": "2026-12-04",
         "digital_date": "2026-12-25",
         "date_verified_in": true,
         "lang": "TE",
-        "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "rating": 8.9,
+        "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+        "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+        "rating": 7.2,
         "ott_platforms": [
-          "Netflix"
+          "Zee5"
         ],
-        "platform": "Netflix",
+        "platform": "Zee5",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 19.5
+        "popularity": 25.0
       },
       {
         "id": 1179380,
@@ -1211,7 +1205,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 8.5
+        "popularity": 9.5
       },
       {
         "id": 1533928,
@@ -1234,7 +1228,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 7.7
+        "popularity": 9.2
       },
       {
         "id": 1395907,
@@ -1257,7 +1251,7 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 14.0
+        "popularity": 14.7
       },
       {
         "id": 1704200,
@@ -1281,6 +1275,29 @@
         "trailer_date": "",
         "date_history": [],
         "popularity": 13.7
+      },
+      {
+        "id": 1202167,
+        "title": "Nakhrewaalii",
+        "status": "OTT RELEASE",
+        "category": "OTT",
+        "date": "24 Dec",
+        "release_date_iso": "2026-12-24",
+        "theatrical_date": "2026-10-30",
+        "digital_date": "2026-12-24",
+        "date_verified_in": true,
+        "lang": "HI",
+        "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+        "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+        "rating": 0.0,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 6.2
       },
       {
         "id": 1475799,
@@ -1304,30 +1321,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.7
-      },
-      {
-        "id": 1202167,
-        "title": "Nakhrewaalii",
-        "status": "OTT RELEASE",
-        "category": "OTT",
-        "date": "24 Dec",
-        "release_date_iso": "2026-12-24",
-        "theatrical_date": "2026-10-30",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "HI",
-        "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
-        "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
-        "rating": 0.0,
-        "ott_platforms": [
-          "Netflix"
-        ],
-        "platform": "Netflix",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 4.0
+        "popularity": 6.0
       },
       {
         "id": 1244547,
@@ -1348,7 +1342,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 3.9
+        "popularity": 4.0
       },
       {
         "id": 1457866,
@@ -1363,7 +1357,7 @@
         "lang": "EN",
         "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
         "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-        "rating": 7.4,
+        "rating": 7.3,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1371,7 +1365,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 196.9
+        "popularity": 221.3
       },
       {
         "id": 1772549,
@@ -1384,7 +1378,7 @@
         "digital_date": "2026-12-23",
         "date_verified_in": true,
         "lang": "HI",
-        "poster_path": "/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+        "poster_path": "/npSoRDwI5OU66T5IHksEzACx3pC.jpg",
         "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
         "rating": 7.3,
         "ott_platforms": [
@@ -1394,7 +1388,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 9.7
+        "popularity": 14.1
       },
       {
         "id": 1649866,
@@ -1415,7 +1409,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.4
+        "popularity": 4.1
       },
       {
         "id": 1384528,
@@ -1430,7 +1424,7 @@
         "lang": "TA",
         "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
         "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
-        "rating": 7.6,
+        "rating": 7.5,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1438,7 +1432,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 28.0
+        "popularity": 26.9
       },
       {
         "id": 1375156,
@@ -1461,7 +1455,7 @@
         "trailer_key": "_OoRiGvO02s",
         "trailer_date": "2026-12-17",
         "date_history": [],
-        "popularity": 14.6
+        "popularity": 13.2
       }
     ]
   },
