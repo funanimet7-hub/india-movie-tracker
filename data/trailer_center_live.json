@@ -2,8 +2,8 @@
   "schema_version": 1,
   "feature": "trailer_center",
   "region": "IN",
-  "updated_at_iso": "2026-12-27T07:01:37+05:30",
-  "updated_label": "27 Dec, 07:01 AM IST",
+  "updated_at_iso": "2026-12-28T07:13:23+05:30",
+  "updated_label": "28 Dec, 07:13 AM IST",
   "counts": {
     "bollywood": 15,
     "hollywood": 15,
@@ -12,6 +12,18 @@
   },
   "categories": {
     "bollywood": [
+      {
+        "id": 1569292,
+        "title": "Monster",
+        "video_key": "GYgYqnsIUnU",
+        "video_title": "Monster Title Glimpse",
+        "trailer_type": "TEASER",
+        "published_iso": "2026-12-27",
+        "published_date": "27 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/GYgYqnsIUnU/hqdefault.jpg",
+        "lang": "HI",
+        "popularity": 3.2
+      },
       {
         "id": 1395907,
         "title": "Adhure Hum Adhure Tum",
@@ -22,7 +34,7 @@
         "published_date": "18 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/M2wxzsMf7Fw/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 14.0
+        "popularity": 14.7
       },
       {
         "id": 1214368,
@@ -34,7 +46,7 @@
         "published_date": "18 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/lb8FebGKTIg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 11.1
+        "popularity": 9.4
       },
       {
         "id": 1145110,
@@ -46,7 +58,7 @@
         "published_date": "16 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6AEju7_sZxg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 169.4
+        "popularity": 180.8
       },
       {
         "id": 1417487,
@@ -58,7 +70,19 @@
         "published_date": "4 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/GdQmEBFxuJg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 35.7
+        "popularity": 33.3
+      },
+      {
+        "id": 1755816,
+        "title": "Delhi 2021",
+        "video_key": "snDGyTHGXY4",
+        "video_title": "Delhi 2021 | Official Trailer | Richa Chadda | Sumeet Vyas | Premieres on 25th Nov |Free 5 on Zee 5",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-11-20",
+        "published_date": "20 Nov 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/snDGyTHGXY4/hqdefault.jpg",
+        "lang": "HI",
+        "popularity": 2.9
       },
       {
         "id": 1698932,
@@ -70,7 +94,7 @@
         "published_date": "18 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/5clmFyvV08Q/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.3
+        "popularity": 3.0
       },
       {
         "id": 1209723,
@@ -82,7 +106,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/yTSDTmdLb0k/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 7.8
+        "popularity": 6.8
       },
       {
         "id": 1510775,
@@ -94,7 +118,7 @@
         "published_date": "11 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uwL2o2GnCrg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.9
+        "popularity": 3.5
       },
       {
         "id": 1475768,
@@ -106,7 +130,7 @@
         "published_date": "10 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/fA8-gXDoAk8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 4.6
+        "popularity": 4.1
       },
       {
         "id": 1755818,
@@ -118,7 +142,7 @@
         "published_date": "6 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/IhiydXy0LcI/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 6.5
+        "popularity": 6.6
       },
       {
         "id": 1493572,
@@ -130,7 +154,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/ym4y_aPk0io/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.5
+        "popularity": 3.4
       },
       {
         "id": 1489396,
@@ -142,19 +166,7 @@
         "published_date": "30 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/nCa4BGy3MJ8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 10.2
-      },
-      {
-        "id": 1802464,
-        "title": "Meethe Mein Kya Hai",
-        "video_key": "Jg8Gz0evaZw",
-        "video_title": "Official Trailer [Subtitled]",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-10-21",
-        "published_date": "21 Oct 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/Jg8Gz0evaZw/hqdefault.jpg",
-        "lang": "HI",
-        "popularity": 2.4
+        "popularity": 10.3
       },
       {
         "id": 718833,
@@ -166,7 +178,7 @@
         "published_date": "18 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/_WKwVQnoutg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.0
+        "popularity": 3.2
       },
       {
         "id": 656908,
@@ -178,19 +190,7 @@
         "published_date": "15 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/AYkPRN874m8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 87.0
-      },
-      {
-        "id": 1202167,
-        "title": "Nakhrewaalii",
-        "video_key": "Gw5_UTgjVgY",
-        "video_title": "Nakhrewaalii Official Trailer|Ansh, Pragati|Rahul S|Jyoti D, Aanand L Rai, Himanshu S|30 Oct Release",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-10-15",
-        "published_date": "15 Oct 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/Gw5_UTgjVgY/hqdefault.jpg",
-        "lang": "HI",
-        "popularity": 4.0
+        "popularity": 87.6
       }
     ],
     "hollywood": [
@@ -204,7 +204,7 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/SLiWA0DIMQw/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 131.7
+        "popularity": 190.3
       },
       {
         "id": 1492198,
@@ -216,7 +216,7 @@
         "published_date": "30 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/kHU6xA3l_Fw/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 25.3
+        "popularity": 21.6
       },
       {
         "id": 1381273,
@@ -228,7 +228,7 @@
         "published_date": "24 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/dUxQ3ltEEwU/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 40.8
+        "popularity": 41.1
       },
       {
         "id": 1003596,
@@ -240,7 +240,7 @@
         "published_date": "23 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/WwXD5OTlyHg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 1120.1
+        "popularity": 1070.7
       },
       {
         "id": 1559982,
@@ -252,7 +252,7 @@
         "published_date": "16 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/tLdpJLVaVRQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 42.9
+        "popularity": 47.8
       },
       {
         "id": 940009,
@@ -264,7 +264,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/oAmCTknTA6I/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 179.6
+        "popularity": 168.2
       },
       {
         "id": 1391239,
@@ -276,7 +276,7 @@
         "published_date": "10 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/lF9n06SMDPU/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 26.7
+        "popularity": 32.0
       },
       {
         "id": 1457866,
@@ -288,7 +288,7 @@
         "published_date": "6 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/fJH-wfSXnWg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 196.9
+        "popularity": 221.3
       },
       {
         "id": 1515392,
@@ -300,7 +300,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 52.8
+        "popularity": 46.8
       },
       {
         "id": 1538497,
@@ -312,7 +312,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9ke5KSOUl-U/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 40.4
+        "popularity": 42.0
       },
       {
         "id": 1300926,
@@ -324,7 +324,7 @@
         "published_date": "4 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/FjYzudbOzlY/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 47.9
+        "popularity": 49.0
       },
       {
         "id": 1137888,
@@ -336,7 +336,7 @@
         "published_date": "2 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/PEVkJHLq4rQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 58.0
+        "popularity": 57.6
       },
       {
         "id": 1170608,
@@ -348,7 +348,7 @@
         "published_date": "27 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 329.9
+        "popularity": 324.5
       },
       {
         "id": 1286656,
@@ -360,7 +360,7 @@
         "published_date": "22 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/jq5oCjhQtIc/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 70.6
+        "popularity": 70.3
       },
       {
         "id": 1562642,
@@ -372,10 +372,22 @@
         "published_date": "14 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/UKaWzMf9Ybc/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 55.5
+        "popularity": 155.1
       }
     ],
     "south_indian": [
+      {
+        "id": 1322273,
+        "title": "Aakasamlo Oka Tara",
+        "video_key": "qeKB7vEpcM8",
+        "video_title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-25",
+        "published_date": "25 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/qeKB7vEpcM8/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 33.6
+      },
       {
         "id": 1544033,
         "title": "Asareeri",
@@ -386,7 +398,7 @@
         "published_date": "24 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/MyblU769-Es/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 3.6
+        "popularity": 3.4
       },
       {
         "id": 1494621,
@@ -398,7 +410,19 @@
         "published_date": "21 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/vwyPoNchE5s/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 5.7
+        "popularity": 6.0
+      },
+      {
+        "id": 1504630,
+        "title": "Mysaa",
+        "video_key": "NacYvYkzUs0",
+        "video_title": "MYSAA Trailer (Telugu)",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-20",
+        "published_date": "20 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/NacYvYkzUs0/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 2.7
       },
       {
         "id": 1443139,
@@ -410,7 +434,7 @@
         "published_date": "18 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/X5hr2cT26ZA/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 3.3
+        "popularity": 4.6
       },
       {
         "id": 1318314,
@@ -422,7 +446,7 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/elf-RA_WuOM/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 12.8
+        "popularity": 34.5
       },
       {
         "id": 1504729,
@@ -434,7 +458,7 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/OE0tIlx6smE/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 12.5
+        "popularity": 12.9
       },
       {
         "id": 1654912,
@@ -446,7 +470,7 @@
         "published_date": "16 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/2Fb1IePIEGU/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 8.2
+        "popularity": 8.8
       },
       {
         "id": 1770836,
@@ -458,7 +482,7 @@
         "published_date": "15 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/owOPbqtsltU/hqdefault.jpg",
         "lang": "KN",
-        "popularity": 5.0
+        "popularity": 4.7
       },
       {
         "id": 1713187,
@@ -470,7 +494,7 @@
         "published_date": "10 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/KueirYhyjBU/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 15.3
+        "popularity": 23.9
       },
       {
         "id": 1733518,
@@ -482,7 +506,7 @@
         "published_date": "9 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/0PT0kKtYqvg/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 9.2
+        "popularity": 8.7
       },
       {
         "id": 1704200,
@@ -506,7 +530,7 @@
         "published_date": "2 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/1Zydh3CSMYA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 31.9
+        "popularity": 29.1
       },
       {
         "id": 1503283,
@@ -518,7 +542,7 @@
         "published_date": "30 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/_kmYit57O_4/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 4.5
+        "popularity": 4.6
       },
       {
         "id": 1213227,
@@ -530,34 +554,36 @@
         "published_date": "27 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/RpjvbsqyUUQ/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 4.7
-      },
-      {
-        "id": 1395627,
-        "title": "Vrushakarma",
-        "video_key": "R3AzRsIqxb0",
-        "video_title": "Official Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-11-26",
-        "published_date": "26 Nov 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
-        "lang": "TE",
-        "popularity": 22.3
-      },
-      {
-        "id": 1713050,
-        "title": "Alias Rukmini",
-        "video_key": "cRLn0QiWoxY",
-        "video_title": "Official Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-11-26",
-        "published_date": "26 Nov 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/cRLn0QiWoxY/hqdefault.jpg",
-        "lang": "TE",
-        "popularity": 4.2
+        "popularity": 6.1
       }
     ],
     "hindi_dubbed": [
+      {
+        "id": 1322273,
+        "title": "Aakasamlo Oka Tara",
+        "video_key": "qeKB7vEpcM8",
+        "video_title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-25",
+        "published_date": "25 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/qeKB7vEpcM8/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 33.6,
+        "hindi_dubbed": true
+      },
+      {
+        "id": 1504630,
+        "title": "Mysaa",
+        "video_key": "NacYvYkzUs0",
+        "video_title": "MYSAA Trailer (Telugu)",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-12-20",
+        "published_date": "20 Dec 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/NacYvYkzUs0/hqdefault.jpg",
+        "lang": "TE",
+        "popularity": 2.7,
+        "hindi_dubbed": true
+      },
       {
         "id": 1402181,
         "title": "Scene",
@@ -568,7 +594,7 @@
         "published_date": "2 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/1Zydh3CSMYA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 31.9,
+        "popularity": 29.1,
         "hindi_dubbed": true
       },
       {
@@ -581,7 +607,7 @@
         "published_date": "27 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/RpjvbsqyUUQ/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 4.7,
+        "popularity": 6.1,
         "hindi_dubbed": true
       },
       {
@@ -594,7 +620,7 @@
         "published_date": "26 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 22.3,
+        "popularity": 29.4,
         "hindi_dubbed": true
       },
       {
@@ -607,7 +633,7 @@
         "published_date": "23 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/WwXD5OTlyHg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 1120.1,
+        "popularity": 1070.7,
         "hindi_dubbed": true
       },
       {
@@ -620,7 +646,7 @@
         "published_date": "14 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6ov8KjUENv0/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 28.0,
+        "popularity": 26.9,
         "hindi_dubbed": true
       },
       {
@@ -633,7 +659,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/oAmCTknTA6I/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 179.6,
+        "popularity": 168.2,
         "hindi_dubbed": true
       },
       {
@@ -646,7 +672,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 52.8,
+        "popularity": 46.8,
         "hindi_dubbed": true
       },
       {
@@ -659,7 +685,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9ke5KSOUl-U/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 40.4,
+        "popularity": 42.0,
         "hindi_dubbed": true
       },
       {
@@ -672,7 +698,7 @@
         "published_date": "4 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/FjYzudbOzlY/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 47.9,
+        "popularity": 49.0,
         "hindi_dubbed": true
       },
       {
@@ -685,7 +711,7 @@
         "published_date": "2 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/PEVkJHLq4rQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 58.0,
+        "popularity": 57.6,
         "hindi_dubbed": true
       },
       {
@@ -698,7 +724,7 @@
         "published_date": "27 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 329.9,
+        "popularity": 324.5,
         "hindi_dubbed": true
       },
       {
@@ -711,46 +737,20 @@
         "published_date": "23 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6Xk1XvhUGPM/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 2.7,
+        "popularity": 2.5,
         "hindi_dubbed": true
       },
       {
-        "id": 1327835,
-        "title": "Mookuthi Amman 2",
-        "video_key": "9NwfsabL4js",
-        "video_title": "Teaser",
+        "id": 1612811,
+        "title": "Disco",
+        "video_key": "1tbm9VSkYG4",
+        "video_title": "Official Teaser",
         "trailer_type": "TEASER",
-        "published_iso": "2026-09-14",
-        "published_date": "14 Sep 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/9NwfsabL4js/hqdefault.jpg",
-        "lang": "TA",
-        "popularity": 6.6,
-        "hindi_dubbed": true
-      },
-      {
-        "id": 1400336,
-        "title": "Focker In-Law",
-        "video_key": "9CKu3WoMYCg",
-        "video_title": "Official International Trailer",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-09-03",
-        "published_date": "3 Sep 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/9CKu3WoMYCg/hqdefault.jpg",
-        "lang": "EN",
-        "popularity": 34.1,
-        "hindi_dubbed": true
-      },
-      {
-        "id": 645708,
-        "title": "Dragon",
-        "video_key": "FlOzIM7Yov4",
-        "video_title": "Dragon Glimpse - Telugu | NTR | Anil Kapoor | Rukmini Vasanth | Ravi Basrur | Prashanth Neel",
-        "trailer_type": "TEASER",
-        "published_iso": "2026-05-22",
-        "published_date": "22 May 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/FlOzIM7Yov4/hqdefault.jpg",
-        "lang": "TE",
-        "popularity": 8.1,
+        "published_iso": "2026-10-22",
+        "published_date": "22 Oct 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/1tbm9VSkYG4/hqdefault.jpg",
+        "lang": "ML",
+        "popularity": 2.2,
         "hindi_dubbed": true
       }
     ]
