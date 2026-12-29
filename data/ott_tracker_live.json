@@ -2,26 +2,47 @@
   "schema_version": 1,
   "feature": "ott_tracker",
   "region": "IN",
-  "updated_at_iso": "2026-12-28T06:56:23+05:30",
-  "updated_label": "28 Dec, 06:56 AM IST",
+  "updated_at_iso": "2026-12-29T07:33:12+05:30",
+  "updated_label": "29 Dec, 07:33 AM IST",
   "counts": {
     "all": 30,
     "netflix": 15,
     "prime": 15,
     "jiohotstar": 15,
-    "sonyliv": 2,
+    "sonyliv": 4,
     "zee5": 1,
     "other": 15
   },
   "platforms": {
     "all": [
       {
+        "id": 456,
+        "media_type": "SERIES",
+        "title": "The Simpsons",
+        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "release_date_iso": "2026-12-27",
+        "release_date": "27 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 38,
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
+        "popularity": 262.3
+      },
+      {
         "id": 258862,
         "media_type": "SERIES",
         "title": "Sacred Jewel",
         "poster_path": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-        "release_date_iso": "2026-12-26",
-        "release_date": "26 Dec 2026",
+        "release_date_iso": "2026-12-27",
+        "release_date": "27 Dec 2026",
         "lang": "KO",
         "platforms": [
           "Amazon Prime Video",
@@ -33,7 +54,7 @@
         "rating": 6.9,
         "seasons": 1,
         "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, the...",
-        "popularity": 51.1
+        "popularity": 47.2
       },
       {
         "id": 224377,
@@ -68,10 +89,29 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 8.0,
+        "rating": 8.1,
         "seasons": 1,
         "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-        "popularity": 108.9
+        "popularity": 127.5
+      },
+      {
+        "id": 1322273,
+        "media_type": "MOVIE",
+        "title": "Aakasamlo Oka Tara",
+        "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "release_date_iso": "2026-12-25",
+        "release_date": "25 Dec 2026",
+        "lang": "TE",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 8.2,
+        "seasons": 0,
+        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+        "popularity": 80.8
       },
       {
         "id": 296244,
@@ -90,7 +130,7 @@
         "rating": 8.3,
         "seasons": 1,
         "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-        "popularity": 78.5
+        "popularity": 74.1
       },
       {
         "id": 1579433,
@@ -106,29 +146,10 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 6.7,
+        "rating": 7.2,
         "seasons": 0,
         "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-        "popularity": 54.6
-      },
-      {
-        "id": 1322273,
-        "media_type": "MOVIE",
-        "title": "Aakasamlo Oka Tara",
-        "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-        "release_date_iso": "2026-12-25",
-        "release_date": "25 Dec 2026",
-        "lang": "TE",
-        "platforms": [
-          "Netflix"
-        ],
-        "platform_keys": [
-          "netflix"
-        ],
-        "rating": 8.1,
-        "seasons": 0,
-        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "popularity": 33.6
+        "popularity": 59.8
       },
       {
         "id": 1437696,
@@ -149,7 +170,7 @@
         "rating": 7.1,
         "seasons": 0,
         "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "popularity": 26.7
+        "popularity": 31.6
       },
       {
         "id": 1395627,
@@ -165,10 +186,10 @@
         "platform_keys": [
           "zee5"
         ],
-        "rating": 7.2,
+        "rating": 7.0,
         "seasons": 0,
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "popularity": 25.0
+        "popularity": 29.4
       },
       {
         "id": 344510,
@@ -187,7 +208,7 @@
         "rating": 7.0,
         "seasons": 1,
         "overview": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
-        "popularity": 11.1
+        "popularity": 14.5
       },
       {
         "id": 82596,
@@ -206,7 +227,7 @@
         "rating": 7.5,
         "seasons": 6,
         "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-        "popularity": 121.7
+        "popularity": 141.5
       },
       {
         "id": 310209,
@@ -226,7 +247,26 @@
         "rating": 4.9,
         "seasons": 1,
         "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
-        "popularity": 17.0
+        "popularity": 18.1
+      },
+      {
+        "id": 1704200,
+        "media_type": "MOVIE",
+        "title": "Hail Mary",
+        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "ML",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.5,
+        "seasons": 0,
+        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+        "popularity": 15.9
       },
       {
         "id": 1395907,
@@ -245,26 +285,7 @@
         "rating": 10.0,
         "seasons": 0,
         "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-        "popularity": 14.7
-      },
-      {
-        "id": 1704200,
-        "media_type": "MOVIE",
-        "title": "Hail Mary",
-        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-        "release_date_iso": "2026-12-24",
-        "release_date": "24 Dec 2026",
-        "lang": "ML",
-        "platforms": [
-          "Netflix"
-        ],
-        "platform_keys": [
-          "netflix"
-        ],
-        "rating": 7.0,
-        "seasons": 0,
-        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "popularity": 13.7
+        "popularity": 14.3
       },
       {
         "id": 1620334,
@@ -280,10 +301,10 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 5.2,
+        "rating": 5.0,
         "seasons": 0,
         "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-        "popularity": 297.1
+        "popularity": 347.8
       },
       {
         "id": 1457866,
@@ -299,10 +320,10 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 7.3,
+        "rating": 7.4,
         "seasons": 0,
         "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and...",
-        "popularity": 221.3
+        "popularity": 240.0
       },
       {
         "id": 107113,
@@ -323,7 +344,7 @@
         "rating": 8.4,
         "seasons": 6,
         "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-        "popularity": 186.9
+        "popularity": 208.5
       },
       {
         "id": 130853,
@@ -344,7 +365,7 @@
         "rating": 7.2,
         "seasons": 2,
         "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-        "popularity": 102.6
+        "popularity": 118.6
       },
       {
         "id": 31991,
@@ -363,28 +384,7 @@
         "rating": 6.6,
         "seasons": 21,
         "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
-        "popularity": 73.5
-      },
-      {
-        "id": 292741,
-        "media_type": "SERIES",
-        "title": "Nocturne",
-        "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-        "release_date_iso": "2026-12-22",
-        "release_date": "22 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Apple TV",
-          "Apple TV Amazon Channel"
-        ],
-        "platform_keys": [
-          "other",
-          "prime"
-        ],
-        "rating": 7.5,
-        "seasons": 1,
-        "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-        "popularity": 71.6
+        "popularity": 74.9
       },
       {
         "id": 4656,
@@ -403,28 +403,7 @@
         "rating": 6.7,
         "seasons": 35,
         "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-        "popularity": 140.5
-      },
-      {
-        "id": 456,
-        "media_type": "SERIES",
-        "title": "The Simpsons",
-        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-        "release_date_iso": "2026-12-20",
-        "release_date": "20 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar",
-          "VI movies and tv"
-        ],
-        "platform_keys": [
-          "jiohotstar",
-          "other"
-        ],
-        "rating": 8.0,
-        "seasons": 38,
-        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
-        "popularity": 230.4
+        "popularity": 155.1
       },
       {
         "id": 259909,
@@ -444,7 +423,7 @@
         "rating": 8.6,
         "seasons": 2,
         "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-        "popularity": 144.9
+        "popularity": 146.3
       },
       {
         "id": 81723,
@@ -463,7 +442,7 @@
         "rating": 7.7,
         "seasons": 5,
         "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adherin...",
-        "popularity": 98.3
+        "popularity": 104.6
       },
       {
         "id": 302987,
@@ -482,7 +461,7 @@
         "rating": 7.5,
         "seasons": 1,
         "overview": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
-        "popularity": 24.3
+        "popularity": 56.0
       },
       {
         "id": 30983,
@@ -503,7 +482,7 @@
         "rating": 8.0,
         "seasons": 1,
         "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-        "popularity": 113.7
+        "popularity": 180.8
       },
       {
         "id": 153312,
@@ -522,26 +501,7 @@
         "rating": 8.3,
         "seasons": 4,
         "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-        "popularity": 173.9
-      },
-      {
-        "id": 940009,
-        "media_type": "MOVIE",
-        "title": "Ray Gunn",
-        "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-        "release_date_iso": "2026-12-18",
-        "release_date": "18 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Netflix"
-        ],
-        "platform_keys": [
-          "netflix"
-        ],
-        "rating": 7.9,
-        "seasons": 0,
-        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-        "popularity": 168.2
+        "popularity": 179.4
       },
       {
         "id": 71026,
@@ -561,7 +521,26 @@
         "rating": 6.3,
         "seasons": 24,
         "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
-        "popularity": 104.1
+        "popularity": 166.8
+      },
+      {
+        "id": 940009,
+        "media_type": "MOVIE",
+        "title": "Ray Gunn",
+        "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.9,
+        "seasons": 0,
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "popularity": 154.3
       },
       {
         "id": 220542,
@@ -585,7 +564,7 @@
         "rating": 8.7,
         "seasons": 1,
         "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
-        "popularity": 98.3
+        "popularity": 112.3
       },
       {
         "id": 57532,
@@ -607,7 +586,26 @@
         "rating": 7.0,
         "seasons": 14,
         "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
-        "popularity": 95.5
+        "popularity": 98.5
+      },
+      {
+        "id": 1384528,
+        "media_type": "MOVIE",
+        "title": "O.M: Operation Mole",
+        "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "TA",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.5,
+        "seasons": 0,
+        "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+        "popularity": 26.3
       }
     ],
     "netflix": [
@@ -625,29 +623,10 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 8.0,
+        "rating": 8.1,
         "seasons": 1,
         "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-        "popularity": 108.9
-      },
-      {
-        "id": 1579433,
-        "media_type": "MOVIE",
-        "title": "Mission: Cross 2",
-        "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-        "release_date_iso": "2026-12-25",
-        "release_date": "25 Dec 2026",
-        "lang": "KO",
-        "platforms": [
-          "Netflix"
-        ],
-        "platform_keys": [
-          "netflix"
-        ],
-        "rating": 6.7,
-        "seasons": 0,
-        "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-        "popularity": 54.6
+        "popularity": 127.5
       },
       {
         "id": 1322273,
@@ -663,10 +642,29 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 8.1,
+        "rating": 8.2,
         "seasons": 0,
         "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "popularity": 33.6
+        "popularity": 80.8
+      },
+      {
+        "id": 1579433,
+        "media_type": "MOVIE",
+        "title": "Mission: Cross 2",
+        "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+        "release_date_iso": "2026-12-25",
+        "release_date": "25 Dec 2026",
+        "lang": "KO",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.2,
+        "seasons": 0,
+        "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+        "popularity": 59.8
       },
       {
         "id": 344510,
@@ -685,7 +683,7 @@
         "rating": 7.0,
         "seasons": 1,
         "overview": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
-        "popularity": 11.1
+        "popularity": 14.5
       },
       {
         "id": 82596,
@@ -704,7 +702,26 @@
         "rating": 7.5,
         "seasons": 6,
         "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-        "popularity": 121.7
+        "popularity": 141.5
+      },
+      {
+        "id": 1704200,
+        "media_type": "MOVIE",
+        "title": "Hail Mary",
+        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+        "release_date_iso": "2026-12-24",
+        "release_date": "24 Dec 2026",
+        "lang": "ML",
+        "platforms": [
+          "Netflix"
+        ],
+        "platform_keys": [
+          "netflix"
+        ],
+        "rating": 7.5,
+        "seasons": 0,
+        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+        "popularity": 15.9
       },
       {
         "id": 1395907,
@@ -723,26 +740,7 @@
         "rating": 10.0,
         "seasons": 0,
         "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-        "popularity": 14.7
-      },
-      {
-        "id": 1704200,
-        "media_type": "MOVIE",
-        "title": "Hail Mary",
-        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-        "release_date_iso": "2026-12-24",
-        "release_date": "24 Dec 2026",
-        "lang": "ML",
-        "platforms": [
-          "Netflix"
-        ],
-        "platform_keys": [
-          "netflix"
-        ],
-        "rating": 7.0,
-        "seasons": 0,
-        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "popularity": 13.7
+        "popularity": 14.3
       },
       {
         "id": 1620334,
@@ -758,10 +756,10 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 5.2,
+        "rating": 5.0,
         "seasons": 0,
         "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-        "popularity": 297.1
+        "popularity": 347.8
       },
       {
         "id": 1457866,
@@ -777,10 +775,10 @@
         "platform_keys": [
           "netflix"
         ],
-        "rating": 7.3,
+        "rating": 7.4,
         "seasons": 0,
         "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and...",
-        "popularity": 221.3
+        "popularity": 240.0
       },
       {
         "id": 31991,
@@ -799,7 +797,7 @@
         "rating": 6.6,
         "seasons": 21,
         "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
-        "popularity": 73.5
+        "popularity": 74.9
       },
       {
         "id": 4656,
@@ -818,7 +816,7 @@
         "rating": 6.7,
         "seasons": 35,
         "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-        "popularity": 140.5
+        "popularity": 155.1
       },
       {
         "id": 302987,
@@ -837,7 +835,7 @@
         "rating": 7.5,
         "seasons": 1,
         "overview": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
-        "popularity": 24.3
+        "popularity": 56.0
       },
       {
         "id": 30983,
@@ -858,7 +856,7 @@
         "rating": 8.0,
         "seasons": 1,
         "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-        "popularity": 113.7
+        "popularity": 180.8
       },
       {
         "id": 940009,
@@ -877,7 +875,7 @@
         "rating": 7.9,
         "seasons": 0,
         "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-        "popularity": 168.2
+        "popularity": 154.3
       },
       {
         "id": 220542,
@@ -901,7 +899,7 @@
         "rating": 8.7,
         "seasons": 1,
         "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
-        "popularity": 98.3
+        "popularity": 112.3
       }
     ],
     "prime": [
@@ -910,8 +908,8 @@
         "media_type": "SERIES",
         "title": "Sacred Jewel",
         "poster_path": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-        "release_date_iso": "2026-12-26",
-        "release_date": "26 Dec 2026",
+        "release_date_iso": "2026-12-27",
+        "release_date": "27 Dec 2026",
         "lang": "KO",
         "platforms": [
           "Amazon Prime Video",
@@ -923,7 +921,7 @@
         "rating": 6.9,
         "seasons": 1,
         "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, the...",
-        "popularity": 51.1
+        "popularity": 47.2
       },
       {
         "id": 1437696,
@@ -944,7 +942,7 @@
         "rating": 7.1,
         "seasons": 0,
         "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "popularity": 26.7
+        "popularity": 31.6
       },
       {
         "id": 310209,
@@ -964,7 +962,7 @@
         "rating": 4.9,
         "seasons": 1,
         "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
-        "popularity": 17.0
+        "popularity": 18.1
       },
       {
         "id": 130853,
@@ -985,28 +983,7 @@
         "rating": 7.2,
         "seasons": 2,
         "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-        "popularity": 102.6
-      },
-      {
-        "id": 292741,
-        "media_type": "SERIES",
-        "title": "Nocturne",
-        "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-        "release_date_iso": "2026-12-22",
-        "release_date": "22 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Apple TV",
-          "Apple TV Amazon Channel"
-        ],
-        "platform_keys": [
-          "other",
-          "prime"
-        ],
-        "rating": 7.5,
-        "seasons": 1,
-        "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-        "popularity": 71.6
+        "popularity": 118.6
       },
       {
         "id": 259909,
@@ -1026,7 +1003,7 @@
         "rating": 8.6,
         "seasons": 2,
         "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-        "popularity": 144.9
+        "popularity": 146.3
       },
       {
         "id": 30983,
@@ -1047,7 +1024,7 @@
         "rating": 8.0,
         "seasons": 1,
         "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-        "popularity": 113.7
+        "popularity": 180.8
       },
       {
         "id": 71026,
@@ -1067,7 +1044,7 @@
         "rating": 6.3,
         "seasons": 24,
         "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
-        "popularity": 104.1
+        "popularity": 166.8
       },
       {
         "id": 220542,
@@ -1091,7 +1068,7 @@
         "rating": 8.7,
         "seasons": 1,
         "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
-        "popularity": 98.3
+        "popularity": 112.3
       },
       {
         "id": 80748,
@@ -1111,7 +1088,7 @@
         "rating": 7.9,
         "seasons": 9,
         "overview": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-        "popularity": 88.6
+        "popularity": 111.7
       },
       {
         "id": 44006,
@@ -1134,7 +1111,7 @@
         "rating": 8.4,
         "seasons": 15,
         "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
-        "popularity": 100.1
+        "popularity": 121.4
       },
       {
         "id": 58841,
@@ -1158,7 +1135,7 @@
         "rating": 8.4,
         "seasons": 14,
         "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
-        "popularity": 90.4
+        "popularity": 107.1
       },
       {
         "id": 62650,
@@ -1180,7 +1157,7 @@
         "rating": 8.2,
         "seasons": 12,
         "overview": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together. They will tackle unique new cases inspired by topical events, forging fiery relationships in the pulse-pounding pandemonium of the emergency room.",
-        "popularity": 78.1
+        "popularity": 96.6
       },
       {
         "id": 4614,
@@ -1200,7 +1177,7 @@
         "rating": 7.6,
         "seasons": 24,
         "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-        "popularity": 213.5
+        "popularity": 256.8
       },
       {
         "id": 45790,
@@ -1223,272 +1200,7 @@
         "rating": 8.5,
         "seasons": 6,
         "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-        "popularity": 100.5
-      }
-    ],
-    "jiohotstar": [
-      {
-        "id": 224377,
-        "media_type": "SERIES",
-        "title": "Harry Potter",
-        "poster_path": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-        "release_date_iso": "2026-12-25",
-        "release_date": "25 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 7.9,
-        "seasons": 1,
-        "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is for...",
-        "popularity": 640.8
-      },
-      {
-        "id": 296244,
-        "media_type": "SERIES",
-        "title": "Frisco King",
-        "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-        "release_date_iso": "2026-12-25",
-        "release_date": "25 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 8.3,
-        "seasons": 1,
-        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-        "popularity": 78.5
-      },
-      {
-        "id": 107113,
-        "media_type": "SERIES",
-        "title": "Only Murders in the Building",
-        "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-        "release_date_iso": "2026-12-22",
-        "release_date": "22 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar",
-          "VI movies and tv"
-        ],
-        "platform_keys": [
-          "jiohotstar",
-          "other"
-        ],
-        "rating": 8.4,
-        "seasons": 6,
-        "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-        "popularity": 186.9
-      },
-      {
-        "id": 456,
-        "media_type": "SERIES",
-        "title": "The Simpsons",
-        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-        "release_date_iso": "2026-12-20",
-        "release_date": "20 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar",
-          "VI movies and tv"
-        ],
-        "platform_keys": [
-          "jiohotstar",
-          "other"
-        ],
-        "rating": 8.0,
-        "seasons": 38,
-        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
-        "popularity": 230.4
-      },
-      {
-        "id": 81723,
-        "media_type": "SERIES",
-        "title": "The Gilded Age",
-        "poster_path": "/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-        "release_date_iso": "2026-12-20",
-        "release_date": "20 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 7.7,
-        "seasons": 5,
-        "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adherin...",
-        "popularity": 98.3
-      },
-      {
-        "id": 153312,
-        "media_type": "SERIES",
-        "title": "Tulsa King",
-        "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-        "release_date_iso": "2026-12-18",
-        "release_date": "18 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 8.3,
-        "seasons": 4,
-        "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-        "popularity": 173.9
-      },
-      {
-        "id": 291074,
-        "media_type": "SERIES",
-        "title": "ted: the animated series",
-        "poster_path": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-        "release_date_iso": "2026-12-17",
-        "release_date": "17 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 6.8,
-        "seasons": 1,
-        "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-        "popularity": 17.8
-      },
-      {
-        "id": 14658,
-        "media_type": "SERIES",
-        "title": "Survivor",
-        "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-        "release_date_iso": "2026-12-16",
-        "release_date": "16 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 7.2,
-        "seasons": 51,
-        "overview": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxur...",
-        "popularity": 76.5
-      },
-      {
-        "id": 1667,
-        "media_type": "SERIES",
-        "title": "Saturday Night Live",
-        "poster_path": "/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
-        "release_date_iso": "2026-12-12",
-        "release_date": "12 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 6.9,
-        "seasons": 52,
-        "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an openin...",
-        "popularity": 95.5
-      },
-      {
-        "id": 44006,
-        "media_type": "SERIES",
-        "title": "Chicago Fire",
-        "poster_path": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
-        "release_date_iso": "2026-12-09",
-        "release_date": "9 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Amazon Prime Video",
-          "JioHotstar",
-          "VI movies and tv"
-        ],
-        "platform_keys": [
-          "prime",
-          "jiohotstar",
-          "other"
-        ],
-        "rating": 8.4,
-        "seasons": 15,
-        "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
-        "popularity": 100.1
-      },
-      {
-        "id": 58841,
-        "media_type": "SERIES",
-        "title": "Chicago P.D.",
-        "poster_path": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
-        "release_date_iso": "2026-12-09",
-        "release_date": "9 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Netflix",
-          "Amazon Prime Video",
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "netflix",
-          "prime",
-          "jiohotstar",
-          "other"
-        ],
-        "rating": 8.4,
-        "seasons": 14,
-        "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
-        "popularity": 90.4
-      },
-      {
-        "id": 62650,
-        "media_type": "SERIES",
-        "title": "Chicago Med",
-        "poster_path": "/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
-        "release_date_iso": "2026-12-09",
-        "release_date": "9 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Amazon Prime Video",
-          "JioHotstar",
-          "Amazon Prime Video with Ads"
-        ],
-        "platform_keys": [
-          "prime",
-          "jiohotstar"
-        ],
-        "rating": 8.2,
-        "seasons": 12,
-        "overview": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together. They will tackle unique new cases inspired by topical events, forging fiery relationships in the pulse-pounding pandemonium of the emergency room.",
-        "popularity": 78.1
-      },
-      {
-        "id": 1519780,
-        "media_type": "MOVIE",
-        "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-        "poster_path": "/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
-        "release_date_iso": "2026-12-04",
-        "release_date": "4 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar"
-        ],
-        "platform_keys": [
-          "jiohotstar"
-        ],
-        "rating": 6.7,
-        "seasons": 0,
-        "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
-        "popularity": 14.1
+        "popularity": 129.2
       },
       {
         "id": 2734,
@@ -1512,7 +1224,296 @@
         "rating": 8.0,
         "seasons": 28,
         "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-        "popularity": 296.9
+        "popularity": 357.3
+      }
+    ],
+    "jiohotstar": [
+      {
+        "id": 456,
+        "media_type": "SERIES",
+        "title": "The Simpsons",
+        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "release_date_iso": "2026-12-27",
+        "release_date": "27 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 38,
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
+        "popularity": 262.3
+      },
+      {
+        "id": 224377,
+        "media_type": "SERIES",
+        "title": "Harry Potter",
+        "poster_path": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+        "release_date_iso": "2026-12-25",
+        "release_date": "25 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.9,
+        "seasons": 1,
+        "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is for...",
+        "popularity": 640.8
+      },
+      {
+        "id": 296244,
+        "media_type": "SERIES",
+        "title": "Frisco King",
+        "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "release_date_iso": "2026-12-25",
+        "release_date": "25 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 8.3,
+        "seasons": 1,
+        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+        "popularity": 74.1
+      },
+      {
+        "id": 107113,
+        "media_type": "SERIES",
+        "title": "Only Murders in the Building",
+        "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+        "release_date_iso": "2026-12-22",
+        "release_date": "22 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 6,
+        "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+        "popularity": 208.5
+      },
+      {
+        "id": 81723,
+        "media_type": "SERIES",
+        "title": "The Gilded Age",
+        "poster_path": "/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+        "release_date_iso": "2026-12-20",
+        "release_date": "20 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.7,
+        "seasons": 5,
+        "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adherin...",
+        "popularity": 104.6
+      },
+      {
+        "id": 153312,
+        "media_type": "SERIES",
+        "title": "Tulsa King",
+        "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+        "release_date_iso": "2026-12-18",
+        "release_date": "18 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 8.3,
+        "seasons": 4,
+        "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+        "popularity": 179.4
+      },
+      {
+        "id": 291074,
+        "media_type": "SERIES",
+        "title": "ted: the animated series",
+        "poster_path": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+        "release_date_iso": "2026-12-17",
+        "release_date": "17 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 6.7,
+        "seasons": 1,
+        "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+        "popularity": 20.7
+      },
+      {
+        "id": 14658,
+        "media_type": "SERIES",
+        "title": "Survivor",
+        "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+        "release_date_iso": "2026-12-16",
+        "release_date": "16 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 7.2,
+        "seasons": 51,
+        "overview": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxur...",
+        "popularity": 78.0
+      },
+      {
+        "id": 1667,
+        "media_type": "SERIES",
+        "title": "Saturday Night Live",
+        "poster_path": "/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+        "release_date_iso": "2026-12-12",
+        "release_date": "12 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 6.9,
+        "seasons": 52,
+        "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an openin...",
+        "popularity": 114.5
+      },
+      {
+        "id": 44006,
+        "media_type": "SERIES",
+        "title": "Chicago Fire",
+        "poster_path": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 15,
+        "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
+        "popularity": 121.4
+      },
+      {
+        "id": 58841,
+        "media_type": "SERIES",
+        "title": "Chicago P.D.",
+        "poster_path": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.4,
+        "seasons": 14,
+        "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
+        "popularity": 107.1
+      },
+      {
+        "id": 62650,
+        "media_type": "SERIES",
+        "title": "Chicago Med",
+        "poster_path": "/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+        "release_date_iso": "2026-12-09",
+        "release_date": "9 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Amazon Prime Video",
+          "JioHotstar",
+          "Amazon Prime Video with Ads"
+        ],
+        "platform_keys": [
+          "prime",
+          "jiohotstar"
+        ],
+        "rating": 8.2,
+        "seasons": 12,
+        "overview": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together. They will tackle unique new cases inspired by topical events, forging fiery relationships in the pulse-pounding pandemonium of the emergency room.",
+        "popularity": 96.6
+      },
+      {
+        "id": 1519780,
+        "media_type": "MOVIE",
+        "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+        "poster_path": "/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
+        "release_date_iso": "2026-12-04",
+        "release_date": "4 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "jiohotstar"
+        ],
+        "rating": 6.7,
+        "seasons": 0,
+        "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+        "popularity": 14.0
+      },
+      {
+        "id": 2734,
+        "media_type": "SERIES",
+        "title": "Law & Order: Special Victims Unit",
+        "poster_path": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "release_date_iso": "2026-12-03",
+        "release_date": "3 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "Netflix",
+          "Amazon Prime Video",
+          "JioHotstar"
+        ],
+        "platform_keys": [
+          "netflix",
+          "prime",
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 28,
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "popularity": 357.3
       },
       {
         "id": 549,
@@ -1531,7 +1532,7 @@
         "rating": 7.3,
         "seasons": 26,
         "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working...",
-        "popularity": 257.2
+        "popularity": 313.9
       }
     ],
     "sonyliv": [
@@ -1557,7 +1558,54 @@
         "rating": 8.7,
         "seasons": 1,
         "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
-        "popularity": 98.3
+        "popularity": 112.3
+      },
+      {
+        "id": 296286,
+        "media_type": "SERIES",
+        "title": "Smoking Behind the Supermarket with You",
+        "poster_path": "/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+        "release_date_iso": "2026-09-24",
+        "release_date": "24 Sep 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.4,
+        "seasons": 1,
+        "overview": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—un...",
+        "popularity": 15.2
+      },
+      {
+        "id": 284029,
+        "media_type": "SERIES",
+        "title": "The Cat and the Dragon",
+        "poster_path": "/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+        "release_date_iso": "2026-09-19",
+        "release_date": "19 Sep 2026",
+        "lang": "JA",
+        "platforms": [
+          "Crunchyroll",
+          "Sony Liv",
+          "Crunchyroll Amazon Channel"
+        ],
+        "platform_keys": [
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.1,
+        "seasons": 1,
+        "overview": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowl...",
+        "popularity": 14.6
       },
       {
         "id": 1083381,
@@ -1578,7 +1626,7 @@
         "rating": 7.0,
         "seasons": 0,
         "overview": "A strange doorway appears in the basement of a furniture showroom.",
-        "popularity": 37.9
+        "popularity": 39.2
       }
     ],
     "zee5": [
@@ -1596,13 +1644,34 @@
         "platform_keys": [
           "zee5"
         ],
-        "rating": 7.2,
+        "rating": 7.0,
         "seasons": 0,
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "popularity": 25.0
+        "popularity": 29.4
       }
     ],
     "other": [
+      {
+        "id": 456,
+        "media_type": "SERIES",
+        "title": "The Simpsons",
+        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "release_date_iso": "2026-12-27",
+        "release_date": "27 Dec 2026",
+        "lang": "EN",
+        "platforms": [
+          "JioHotstar",
+          "VI movies and tv"
+        ],
+        "platform_keys": [
+          "jiohotstar",
+          "other"
+        ],
+        "rating": 8.0,
+        "seasons": 38,
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
+        "popularity": 262.3
+      },
       {
         "id": 1437696,
         "media_type": "MOVIE",
@@ -1622,7 +1691,7 @@
         "rating": 7.1,
         "seasons": 0,
         "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "popularity": 26.7
+        "popularity": 31.6
       },
       {
         "id": 107113,
@@ -1643,7 +1712,7 @@
         "rating": 8.4,
         "seasons": 6,
         "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-        "popularity": 186.9
+        "popularity": 208.5
       },
       {
         "id": 130853,
@@ -1664,49 +1733,7 @@
         "rating": 7.2,
         "seasons": 2,
         "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-        "popularity": 102.6
-      },
-      {
-        "id": 292741,
-        "media_type": "SERIES",
-        "title": "Nocturne",
-        "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-        "release_date_iso": "2026-12-22",
-        "release_date": "22 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "Apple TV",
-          "Apple TV Amazon Channel"
-        ],
-        "platform_keys": [
-          "other",
-          "prime"
-        ],
-        "rating": 7.5,
-        "seasons": 1,
-        "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-        "popularity": 71.6
-      },
-      {
-        "id": 456,
-        "media_type": "SERIES",
-        "title": "The Simpsons",
-        "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-        "release_date_iso": "2026-12-20",
-        "release_date": "20 Dec 2026",
-        "lang": "EN",
-        "platforms": [
-          "JioHotstar",
-          "VI movies and tv"
-        ],
-        "platform_keys": [
-          "jiohotstar",
-          "other"
-        ],
-        "rating": 8.0,
-        "seasons": 38,
-        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The...",
-        "popularity": 230.4
+        "popularity": 118.6
       },
       {
         "id": 220542,
@@ -1730,7 +1757,7 @@
         "rating": 8.7,
         "seasons": 1,
         "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official w...",
-        "popularity": 98.3
+        "popularity": 112.3
       },
       {
         "id": 57532,
@@ -1752,7 +1779,7 @@
         "rating": 7.0,
         "seasons": 14,
         "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
-        "popularity": 95.5
+        "popularity": 98.5
       },
       {
         "id": 30623,
@@ -1771,7 +1798,7 @@
         "rating": 7.7,
         "seasons": 1,
         "overview": "Shin-chan, the boy next door, is a walking disaster, creating chaos wherever he goes. With the body of a child and the mind of an adult, Shinchan is wreaking more havoc than any child before. Shin-chan is carefree, optimistic and gets excited about everything. This 5 year-old likes to do things his way.",
-        "popularity": 82.8
+        "popularity": 141.6
       },
       {
         "id": 44006,
@@ -1794,7 +1821,7 @@
         "rating": 8.4,
         "seasons": 15,
         "overview": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite...",
-        "popularity": 100.1
+        "popularity": 121.4
       },
       {
         "id": 58841,
@@ -1818,7 +1845,7 @@
         "rating": 8.4,
         "seasons": 14,
         "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the I...",
-        "popularity": 90.4
+        "popularity": 107.1
       },
       {
         "id": 45790,
@@ -1841,7 +1868,7 @@
         "rating": 8.5,
         "seasons": 6,
         "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-        "popularity": 100.5
+        "popularity": 129.2
       },
       {
         "id": 2734,
@@ -1865,7 +1892,7 @@
         "rating": 8.0,
         "seasons": 28,
         "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-        "popularity": 296.9
+        "popularity": 357.3
       },
       {
         "id": 1877,
@@ -1886,7 +1913,7 @@
         "rating": 7.9,
         "seasons": 6,
         "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-        "popularity": 75.8
+        "popularity": 89.4
       },
       {
         "id": 1416,
@@ -1905,7 +1932,7 @@
         "rating": 8.2,
         "seasons": 23,
         "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-        "popularity": 219.3
+        "popularity": 246.3
       },
       {
         "id": 75219,
@@ -1926,7 +1953,31 @@
         "rating": 8.2,
         "seasons": 10,
         "overview": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
-        "popularity": 106.3
+        "popularity": 130.1
+      },
+      {
+        "id": 296286,
+        "media_type": "SERIES",
+        "title": "Smoking Behind the Supermarket with You",
+        "poster_path": "/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+        "release_date_iso": "2026-09-24",
+        "release_date": "24 Sep 2026",
+        "lang": "JA",
+        "platforms": [
+          "Netflix",
+          "Crunchyroll",
+          "Sony Liv"
+        ],
+        "platform_keys": [
+          "netflix",
+          "other",
+          "sonyliv",
+          "prime"
+        ],
+        "rating": 8.4,
+        "seasons": 1,
+        "overview": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—un...",
+        "popularity": 15.2
       }
     ]
   }
