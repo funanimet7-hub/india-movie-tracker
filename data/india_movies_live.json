@@ -1,15 +1,38 @@
 {
   "schema_version": 1,
   "region": "IN",
-  "updated_at_iso": "2026-12-29T06:32:27+05:30",
-  "updated_label": "29 Dec, 06:32 AM IST",
+  "updated_at_iso": "2026-12-30T06:04:08+05:30",
+  "updated_label": "30 Dec, 06:04 AM IST",
   "counts": {
     "in_theatres": 15,
     "released": 15,
-    "upcoming": 9,
+    "upcoming": 10,
     "ott_releases": 15
   },
   "highlights": [
+    {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "status": "DELAYED",
+      "category": "THEATRICAL",
+      "date": "8 Jan",
+      "release_date_iso": "2027-01-08",
+      "theatrical_date": "2027-01-08",
+      "digital_date": "",
+      "date_verified_in": true,
+      "lang": "EN",
+      "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "rating": 6.9,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [
+        "DELAYED: 1 Jan -> 8 Jan (2026-12-30)"
+      ],
+      "popularity": 51.2
+    },
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
@@ -21,7 +44,7 @@
       "digital_date": "",
       "date_verified_in": true,
       "lang": "EN",
-      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster_path": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "rating": 6.5,
       "ott_platforms": [],
@@ -29,7 +52,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 1011.9
+      "popularity": 942.7
     },
     {
       "id": 1322273,
@@ -44,7 +67,7 @@
       "lang": "TE",
       "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
       "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-      "rating": 8.2,
+      "rating": 8.1,
       "ott_platforms": [
         "Netflix"
       ],
@@ -52,7 +75,7 @@
       "trailer_key": "qeKB7vEpcM8",
       "trailer_date": "2026-12-25",
       "date_history": [],
-      "popularity": 80.8
+      "popularity": 94.9
     },
     {
       "id": 1260649,
@@ -67,13 +90,13 @@
       "lang": "EN",
       "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "rating": 6.8,
+      "rating": 6.9,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "SLiWA0DIMQw",
       "trailer_date": "2026-12-17",
       "date_history": [],
-      "popularity": 190.3
+      "popularity": 205.5
     },
     {
       "id": 1318314,
@@ -94,7 +117,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 57.3
+      "popularity": 76.9
     },
     {
       "id": 1170608,
@@ -115,7 +138,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 315.4
+      "popularity": 305.4
     },
     {
       "id": 1437696,
@@ -139,28 +162,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 33.1
-    },
-    {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "status": "UPCOMING",
-      "category": "THEATRICAL",
-      "date": "1 Jan",
-      "release_date_iso": "2027-01-01",
-      "theatrical_date": "2027-01-01",
-      "digital_date": "",
-      "date_verified_in": true,
-      "lang": "EN",
-      "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "rating": 6.8,
-      "ott_platforms": [],
-      "platform": "",
-      "trailer_key": "",
-      "trailer_date": "",
-      "date_history": [],
-      "popularity": 50.9
+      "popularity": 31.6
     },
     {
       "id": 1457866,
@@ -175,7 +177,7 @@
       "lang": "EN",
       "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "rating": 7.4,
+      "rating": 7.3,
       "ott_platforms": [
         "Netflix"
       ],
@@ -183,7 +185,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 240.0
+      "popularity": 236.9
     },
     {
       "id": 1395627,
@@ -198,7 +200,7 @@
       "lang": "TE",
       "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
       "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-      "rating": 7.0,
+      "rating": 6.7,
       "ott_platforms": [
         "Zee5"
       ],
@@ -206,7 +208,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 29.4
+      "popularity": 27.8
     },
     {
       "id": 1492198,
@@ -227,7 +229,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 22.3
+      "popularity": 22.9
     },
     {
       "id": 1443139,
@@ -248,28 +250,28 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 5.4
+      "popularity": 5.2
     },
     {
-      "id": 1145110,
-      "title": "King",
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "status": "NOW IN THEATRES",
       "category": "THEATRICAL",
-      "date": "24 Dec",
-      "release_date_iso": "2026-12-24",
-      "theatrical_date": "2026-12-24",
+      "date": "20 Nov",
+      "release_date_iso": "2026-11-20",
+      "theatrical_date": "2026-11-20",
       "digital_date": "",
       "date_verified_in": true,
-      "lang": "HI",
-      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
-      "rating": 5.9,
+      "lang": "EN",
+      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "rating": 7.6,
       "ott_platforms": [],
       "platform": "",
-      "trailer_key": "6AEju7_sZxg",
-      "trailer_date": "2026-12-16",
+      "trailer_key": "",
+      "trailer_date": "",
       "date_history": [],
-      "popularity": 192.9
+      "popularity": 226.8
     }
   ],
   "sections": {
@@ -285,7 +287,7 @@
         "digital_date": "",
         "date_verified_in": true,
         "lang": "EN",
-        "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+        "poster_path": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "rating": 6.5,
         "ott_platforms": [],
@@ -293,7 +295,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 1011.9
+        "popularity": 942.7
       },
       {
         "id": 1170608,
@@ -314,7 +316,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 315.4
+        "popularity": 305.4
       },
       {
         "id": 1457866,
@@ -329,7 +331,7 @@
         "lang": "EN",
         "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
         "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-        "rating": 7.4,
+        "rating": 7.3,
         "ott_platforms": [
           "Netflix"
         ],
@@ -337,7 +339,28 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 240.0
+        "popularity": 236.9
+      },
+      {
+        "id": 1300968,
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "20 Nov",
+        "release_date_iso": "2026-11-20",
+        "theatrical_date": "2026-11-20",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "EN",
+        "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+        "rating": 7.6,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 226.8
       },
       {
         "id": 1145110,
@@ -352,34 +375,13 @@
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
-        "rating": 5.9,
+        "rating": 5.7,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "6AEju7_sZxg",
         "trailer_date": "2026-12-16",
         "date_history": [],
-        "popularity": 192.9
-      },
-      {
-        "id": 1300968,
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "20 Nov",
-        "release_date_iso": "2026-11-20",
-        "theatrical_date": "2026-11-20",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "EN",
-        "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-        "rating": 7.6,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 129.2
+        "popularity": 200.0
       },
       {
         "id": 1322273,
@@ -394,7 +396,7 @@
         "lang": "TE",
         "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
         "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "rating": 8.2,
+        "rating": 8.1,
         "ott_platforms": [
           "Netflix"
         ],
@@ -402,49 +404,7 @@
         "trailer_key": "qeKB7vEpcM8",
         "trailer_date": "2026-12-25",
         "date_history": [],
-        "popularity": 80.8
-      },
-      {
-        "id": 1765072,
-        "title": "You Can See Everything",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "26 Nov",
-        "release_date_iso": "2026-11-26",
-        "theatrical_date": "2026-11-26",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "EN",
-        "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-        "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-        "rating": 8.3,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 66.0
-      },
-      {
-        "id": 1585239,
-        "title": "Club Kid",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "11 Dec",
-        "release_date_iso": "2026-12-11",
-        "theatrical_date": "2026-12-11",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "EN",
-        "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-        "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "rating": 7.8,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 61.2
+        "popularity": 94.9
       },
       {
         "id": 1318314,
@@ -465,7 +425,49 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 57.3
+        "popularity": 76.9
+      },
+      {
+        "id": 1765072,
+        "title": "You Can See Everything",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "26 Nov",
+        "release_date_iso": "2026-11-26",
+        "theatrical_date": "2026-11-26",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "EN",
+        "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+        "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+        "rating": 8.2,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 66.9
+      },
+      {
+        "id": 1585239,
+        "title": "Club Kid",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "11 Dec",
+        "release_date_iso": "2026-12-11",
+        "theatrical_date": "2026-12-11",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "EN",
+        "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+        "rating": 7.7,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 60.9
       },
       {
         "id": 1400336,
@@ -486,28 +488,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 40.1
-      },
-      {
-        "id": 1381273,
-        "title": "Paper Tiger",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "27 Nov",
-        "release_date_iso": "2026-11-27",
-        "theatrical_date": "2026-11-27",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "EN",
-        "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-        "rating": 7.1,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 39.7
+        "popularity": 42.8
       },
       {
         "id": 1381071,
@@ -528,7 +509,28 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 39.6
+        "popularity": 39.8
+      },
+      {
+        "id": 1381273,
+        "title": "Paper Tiger",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "27 Nov",
+        "release_date_iso": "2026-11-27",
+        "theatrical_date": "2026-11-27",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "EN",
+        "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+        "rating": 7.1,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 36.3
       },
       {
         "id": 1395627,
@@ -543,7 +545,7 @@
         "lang": "TE",
         "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 7.0,
+        "rating": 6.7,
         "ott_platforms": [
           "Zee5"
         ],
@@ -551,7 +553,28 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 29.4
+        "popularity": 27.8
+      },
+      {
+        "id": 1713187,
+        "title": "Thagappan",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "24 Dec",
+        "release_date_iso": "2026-12-24",
+        "theatrical_date": "2026-12-24",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "TA",
+        "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+        "overview": "",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 26.4
       },
       {
         "id": 1384528,
@@ -574,28 +597,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 26.3
-      },
-      {
-        "id": 1713187,
-        "title": "Thagappan",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "24 Dec",
-        "release_date_iso": "2026-12-24",
-        "theatrical_date": "2026-12-24",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "TA",
-        "poster_path": "/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
-        "overview": "",
-        "rating": 0.0,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 23.9
+        "popularity": 24.0
       }
     ],
     "released": [
@@ -618,7 +620,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 57.3
+        "popularity": 76.9
       },
       {
         "id": 1437696,
@@ -642,7 +644,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 33.1
+        "popularity": 31.6
       },
       {
         "id": 1443139,
@@ -663,7 +665,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.4
+        "popularity": 5.2
       },
       {
         "id": 1145110,
@@ -678,13 +680,13 @@
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
-        "rating": 5.9,
+        "rating": 5.7,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "6AEju7_sZxg",
         "trailer_date": "2026-12-16",
         "date_history": [],
-        "popularity": 192.9
+        "popularity": 200.0
       },
       {
         "id": 1713187,
@@ -705,7 +707,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 23.9
+        "popularity": 26.4
       },
       {
         "id": 1504729,
@@ -726,7 +728,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.2
+        "popularity": 15.7
       },
       {
         "id": 1395907,
@@ -749,7 +751,7 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 14.3
+        "popularity": 14.1
       },
       {
         "id": 1306500,
@@ -770,7 +772,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 7.8
+        "popularity": 7.4
       },
       {
         "id": 1494621,
@@ -791,7 +793,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.1
+        "popularity": 6.0
       },
       {
         "id": 1170608,
@@ -812,7 +814,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 315.4
+        "popularity": 305.4
       },
       {
         "id": 1675315,
@@ -833,7 +835,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.6
+        "popularity": 5.7
       },
       {
         "id": 1003596,
@@ -846,7 +848,7 @@
         "digital_date": "",
         "date_verified_in": true,
         "lang": "EN",
-        "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+        "poster_path": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "rating": 6.5,
         "ott_platforms": [],
@@ -854,7 +856,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 1011.9
+        "popularity": 942.7
       },
       {
         "id": 1417487,
@@ -877,7 +879,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 29.9
+        "popularity": 26.4
       },
       {
         "id": 1585239,
@@ -892,13 +894,13 @@
         "lang": "EN",
         "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
         "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "rating": 7.8,
+        "rating": 7.7,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 61.2
+        "popularity": 60.9
       },
       {
         "id": 1619638,
@@ -919,7 +921,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 12.7
+        "popularity": 11.7
       }
     ],
     "upcoming": [
@@ -936,34 +938,36 @@
         "lang": "EN",
         "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
         "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "rating": 6.8,
+        "rating": 6.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "SLiWA0DIMQw",
         "trailer_date": "2026-12-17",
         "date_history": [],
-        "popularity": 190.3
+        "popularity": 205.5
       },
       {
         "id": 1300926,
         "title": "The Angry Birds Movie 3",
-        "status": "UPCOMING",
+        "status": "DELAYED",
         "category": "THEATRICAL",
-        "date": "1 Jan",
-        "release_date_iso": "2027-01-01",
-        "theatrical_date": "2027-01-01",
+        "date": "8 Jan",
+        "release_date_iso": "2027-01-08",
+        "theatrical_date": "2027-01-08",
         "digital_date": "",
         "date_verified_in": true,
         "lang": "EN",
         "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
         "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-        "rating": 6.8,
+        "rating": 6.9,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
-        "date_history": [],
-        "popularity": 50.9
+        "date_history": [
+          "DELAYED: 1 Jan -> 8 Jan (2026-12-30)"
+        ],
+        "popularity": 51.2
       },
       {
         "id": 1492198,
@@ -984,7 +988,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 22.3
+        "popularity": 22.9
       },
       {
         "id": 1214368,
@@ -1005,7 +1009,28 @@
         "trailer_key": "lb8FebGKTIg",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 8.9
+        "popularity": 8.1
+      },
+      {
+        "id": 1533741,
+        "title": "Kaaka",
+        "status": "UPCOMING",
+        "category": "THEATRICAL",
+        "date": "13 Jan",
+        "release_date_iso": "2027-01-13",
+        "theatrical_date": "2027-01-13",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "TE",
+        "poster_path": "/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
+        "overview": "",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 3.9
       },
       {
         "id": 1391239,
@@ -1020,13 +1045,13 @@
         "lang": "EN",
         "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
         "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-        "rating": 7.1,
+        "rating": 7.2,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 32.0
+        "popularity": 35.0
       },
       {
         "id": 1770836,
@@ -1047,7 +1072,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.2
+        "popularity": 3.7
       },
       {
         "id": 1384758,
@@ -1068,7 +1093,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.0
+        "popularity": 15.6
       },
       {
         "id": 1147572,
@@ -1086,10 +1111,10 @@
         "rating": 0.0,
         "ott_platforms": [],
         "platform": "",
-        "trailer_key": "rUDxKRL2MPU",
-        "trailer_date": "2026-12-15",
+        "trailer_key": "",
+        "trailer_date": "",
         "date_history": [],
-        "popularity": 14.6
+        "popularity": 14.9
       },
       {
         "id": 1288438,
@@ -1110,7 +1135,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 10.4
+        "popularity": 10.9
       }
     ],
     "ott_releases": [
@@ -1127,7 +1152,7 @@
         "lang": "TE",
         "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
         "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "rating": 8.2,
+        "rating": 8.1,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1135,7 +1160,7 @@
         "trailer_key": "qeKB7vEpcM8",
         "trailer_date": "2026-12-25",
         "date_history": [],
-        "popularity": 80.8
+        "popularity": 94.9
       },
       {
         "id": 1437696,
@@ -1159,7 +1184,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 33.1
+        "popularity": 31.6
       },
       {
         "id": 1395627,
@@ -1174,7 +1199,7 @@
         "lang": "TE",
         "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 7.0,
+        "rating": 6.7,
         "ott_platforms": [
           "Zee5"
         ],
@@ -1182,7 +1207,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 29.4
+        "popularity": 27.8
       },
       {
         "id": 1179380,
@@ -1205,7 +1230,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 11.5
+        "popularity": 12.3
       },
       {
         "id": 1533928,
@@ -1243,7 +1268,7 @@
         "lang": "ML",
         "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
         "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "rating": 7.5,
+        "rating": 7.6,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1251,7 +1276,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.9
+        "popularity": 15.2
       },
       {
         "id": 1395907,
@@ -1274,7 +1299,7 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 14.3
+        "popularity": 14.1
       },
       {
         "id": 1202167,
@@ -1289,7 +1314,7 @@
         "lang": "HI",
         "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
         "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
-        "rating": 0.0,
+        "rating": 4.0,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1297,7 +1322,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.4
+        "popularity": 7.7
       },
       {
         "id": 1475799,
@@ -1321,7 +1346,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.9
+        "popularity": 6.6
       },
       {
         "id": 1244547,
@@ -1342,7 +1367,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.2
+        "popularity": 3.8
       },
       {
         "id": 1457866,
@@ -1357,7 +1382,7 @@
         "lang": "EN",
         "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
         "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-        "rating": 7.4,
+        "rating": 7.3,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1365,7 +1390,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 240.0
+        "popularity": 236.9
       },
       {
         "id": 1772549,
@@ -1388,7 +1413,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.2
+        "popularity": 18.0
       },
       {
         "id": 1649866,
@@ -1409,7 +1434,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.5
+        "popularity": 4.1
       },
       {
         "id": 1384528,
@@ -1432,7 +1457,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 26.3
+        "popularity": 24.0
       },
       {
         "id": 1375156,
@@ -1455,9 +1480,18 @@
         "trailer_key": "_OoRiGvO02s",
         "trailer_date": "2026-12-17",
         "date_history": [],
-        "popularity": 12.7
+        "popularity": 11.7
       }
     ]
   },
-  "recent_changes": []
+  "recent_changes": [
+    {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "change": "DELAYED",
+      "old_date": "2027-01-01",
+      "new_date": "2027-01-08",
+      "recorded_on": "2026-12-30"
+    }
+  ]
 }
