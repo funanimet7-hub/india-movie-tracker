@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
   "region": "IN",
-  "updated_at_iso": "2026-12-31T06:03:41+05:30",
-  "updated_label": "31 Dec, 06:03 AM IST",
+  "updated_at_iso": "2027-01-01T06:06:24+05:30",
+  "updated_label": "1 Jan, 06:06 AM IST",
   "counts": {
     "in_theatres": 15,
     "released": 15,
-    "upcoming": 10,
+    "upcoming": 9,
     "ott_releases": 15
   },
   "highlights": [
     {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
+      "id": 1504630,
+      "title": "Mysaa",
       "status": "RELEASED TODAY",
       "category": "THEATRICAL",
-      "date": "31 Dec",
-      "release_date_iso": "2026-12-31",
-      "theatrical_date": "2026-12-31",
+      "date": "1 Jan",
+      "release_date_iso": "2027-01-01",
+      "theatrical_date": "2027-01-01",
       "digital_date": "",
       "date_verified_in": true,
-      "lang": "EN",
-      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "rating": 6.9,
+      "lang": "TE",
+      "poster_path": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+      "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
+      "rating": 0.0,
       "ott_platforms": [],
       "platform": "",
-      "trailer_key": "SLiWA0DIMQw",
-      "trailer_date": "2026-12-17",
+      "trailer_key": "NacYvYkzUs0",
+      "trailer_date": "2026-12-20",
       "date_history": [],
-      "popularity": 215.5
+      "popularity": 3.3
     },
     {
       "id": 1003596,
@@ -50,28 +50,28 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 922.7
+      "popularity": 919.2
     },
     {
-      "id": 1713050,
-      "title": "Alias Rukmini",
+      "id": 1654912,
+      "title": "Mayan: Chapter 1",
       "status": "NOW IN THEATRES",
       "category": "THEATRICAL",
-      "date": "4 Dec",
-      "release_date_iso": "2026-12-04",
-      "theatrical_date": "2026-12-04",
-      "digital_date": "2026-12-31",
+      "date": "3 Dec",
+      "release_date_iso": "2026-12-03",
+      "theatrical_date": "2026-12-03",
+      "digital_date": "2027-01-01",
       "date_verified_in": true,
-      "lang": "TE",
-      "poster_path": "/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
-      "overview": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
-      "rating": 8.0,
+      "lang": "ML",
+      "poster_path": "/rpDMyzBdN2MjJmpFdosPCVqtxI3.jpg",
+      "overview": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
+      "rating": 6.7,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 3.8
+      "popularity": 9.1
     },
     {
       "id": 1300926,
@@ -86,7 +86,7 @@
       "lang": "EN",
       "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "rating": 6.9,
+      "rating": 6.6,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
@@ -94,7 +94,7 @@
       "date_history": [
         "DELAYED: 1 Jan -> 8 Jan (2026-12-30)"
       ],
-      "popularity": 50.2
+      "popularity": 49.8
     },
     {
       "id": 1170608,
@@ -115,28 +115,28 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 299.5
+      "popularity": 314.3
     },
     {
-      "id": 1596658,
-      "title": "Hello Kadhal",
+      "id": 1713050,
+      "title": "Alias Rukmini",
       "status": "NOW IN THEATRES",
       "category": "THEATRICAL",
       "date": "4 Dec",
       "release_date_iso": "2026-12-04",
       "theatrical_date": "2026-12-04",
-      "digital_date": "2026-12-30",
+      "digital_date": "2026-12-31",
       "date_verified_in": true,
-      "lang": "TA",
-      "poster_path": "/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
-      "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring peo...",
-      "rating": 10.0,
+      "lang": "TE",
+      "poster_path": "/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
+      "overview": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+      "rating": 8.0,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 3.2
+      "popularity": 5.6
     },
     {
       "id": 1492198,
@@ -151,13 +151,76 @@
       "lang": "EN",
       "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "overview": "When a brilliant computer scientist makes an historic breakthrough, he partners with tech entrepreneur Sam Altman, which kicks off an AI arms race.",
-      "rating": 7.2,
+      "rating": 6.8,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 23.4
+      "popularity": 23.7
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "status": "NOW IN THEATRES",
+      "category": "THEATRICAL",
+      "date": "31 Dec",
+      "release_date_iso": "2026-12-31",
+      "theatrical_date": "2026-12-31",
+      "digital_date": "",
+      "date_verified_in": true,
+      "lang": "EN",
+      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "rating": 6.9,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [],
+      "popularity": 221.8
+    },
+    {
+      "id": 1596658,
+      "title": "Hello Kadhal",
+      "status": "NOW IN THEATRES",
+      "category": "THEATRICAL",
+      "date": "4 Dec",
+      "release_date_iso": "2026-12-04",
+      "theatrical_date": "2026-12-04",
+      "digital_date": "2026-12-30",
+      "date_verified_in": true,
+      "lang": "TA",
+      "poster_path": "/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
+      "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring peo...",
+      "rating": 10.0,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "",
+      "trailer_date": "",
+      "date_history": [],
+      "popularity": 4.2
+    },
+    {
+      "id": 1214368,
+      "title": "Golmaal 5",
+      "status": "UPCOMING",
+      "category": "THEATRICAL",
+      "date": "8 Jan",
+      "release_date_iso": "2027-01-08",
+      "theatrical_date": "2027-01-08",
+      "digital_date": "",
+      "date_verified_in": true,
+      "lang": "HI",
+      "poster_path": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
+      "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+      "rating": 0.0,
+      "ott_platforms": [],
+      "platform": "",
+      "trailer_key": "lb8FebGKTIg",
+      "trailer_date": "2026-12-18",
+      "date_history": [],
+      "popularity": 7.8
     },
     {
       "id": 1318314,
@@ -172,13 +235,13 @@
       "lang": "TA",
       "poster_path": "/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
       "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "rating": 9.7,
+      "rating": 9.5,
       "ott_platforms": [],
       "platform": "",
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 100.2
+      "popularity": 104.7
     },
     {
       "id": 1457866,
@@ -201,72 +264,7 @@
       "trailer_key": "",
       "trailer_date": "",
       "date_history": [],
-      "popularity": 232.1
-    },
-    {
-      "id": 1322273,
-      "title": "Aakasamlo Oka Tara",
-      "status": "OTT RELEASE",
-      "category": "OTT",
-      "date": "25 Dec",
-      "release_date_iso": "2026-12-25",
-      "theatrical_date": "2026-11-20",
-      "digital_date": "2026-12-25",
-      "date_verified_in": true,
-      "lang": "TE",
-      "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-      "rating": 8.2,
-      "ott_platforms": [
-        "Netflix"
-      ],
-      "platform": "Netflix",
-      "trailer_key": "qeKB7vEpcM8",
-      "trailer_date": "2026-12-25",
-      "date_history": [],
-      "popularity": 105.4
-    },
-    {
-      "id": 1214368,
-      "title": "Golmaal 5",
-      "status": "UPCOMING",
-      "category": "THEATRICAL",
-      "date": "8 Jan",
-      "release_date_iso": "2027-01-08",
-      "theatrical_date": "2027-01-08",
-      "digital_date": "",
-      "date_verified_in": true,
-      "lang": "HI",
-      "poster_path": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
-      "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
-      "rating": 0.0,
-      "ott_platforms": [],
-      "platform": "",
-      "trailer_key": "lb8FebGKTIg",
-      "trailer_date": "2026-12-18",
-      "date_history": [],
-      "popularity": 7.1
-    },
-    {
-      "id": 1443139,
-      "title": "Reality",
-      "status": "NOW IN THEATRES",
-      "category": "THEATRICAL",
-      "date": "25 Dec",
-      "release_date_iso": "2026-12-25",
-      "theatrical_date": "2026-12-25",
-      "digital_date": "",
-      "date_verified_in": true,
-      "lang": "TE",
-      "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
-      "overview": "",
-      "rating": 6.0,
-      "ott_platforms": [],
-      "platform": "",
-      "trailer_key": "",
-      "trailer_date": "",
-      "date_history": [],
-      "popularity": 5.0
+      "popularity": 219.2
     }
   ],
   "sections": {
@@ -290,7 +288,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 922.7
+        "popularity": 919.2
       },
       {
         "id": 1170608,
@@ -311,7 +309,28 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 299.5
+        "popularity": 314.3
+      },
+      {
+        "id": 1260649,
+        "title": "Jumanji: Open World",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "31 Dec",
+        "release_date_iso": "2026-12-31",
+        "theatrical_date": "2026-12-31",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "EN",
+        "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "rating": 6.9,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 221.8
       },
       {
         "id": 1457866,
@@ -334,28 +353,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 232.1
-      },
-      {
-        "id": 1260649,
-        "title": "Jumanji: Open World",
-        "status": "RELEASED TODAY",
-        "category": "THEATRICAL",
-        "date": "31 Dec",
-        "release_date_iso": "2026-12-31",
-        "theatrical_date": "2026-12-31",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "EN",
-        "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "rating": 6.9,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "SLiWA0DIMQw",
-        "trailer_date": "2026-12-17",
-        "date_history": [],
-        "popularity": 215.5
+        "popularity": 219.2
       },
       {
         "id": 1145110,
@@ -370,13 +368,13 @@
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
-        "rating": 5.7,
+        "rating": 6.0,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 200.1
+        "popularity": 186.7
       },
       {
         "id": 1318314,
@@ -391,13 +389,13 @@
         "lang": "TA",
         "poster_path": "/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
         "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-        "rating": 9.7,
+        "rating": 9.5,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 100.2
+        "popularity": 104.7
       },
       {
         "id": 1400336,
@@ -418,7 +416,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 80.5
+        "popularity": 96.4
       },
       {
         "id": 1765072,
@@ -433,13 +431,13 @@
         "lang": "EN",
         "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
         "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-        "rating": 8.2,
+        "rating": 8.3,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 70.6
+        "popularity": 77.6
       },
       {
         "id": 1585239,
@@ -454,13 +452,13 @@
         "lang": "EN",
         "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
         "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "rating": 7.7,
+        "rating": 7.6,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 57.8
+        "popularity": 54.8
       },
       {
         "id": 1381273,
@@ -475,13 +473,13 @@
         "lang": "EN",
         "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
         "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-        "rating": 7.1,
+        "rating": 7.0,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 32.6
+        "popularity": 31.8
       },
       {
         "id": 1395627,
@@ -496,7 +494,7 @@
         "lang": "TE",
         "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.7,
+        "rating": 6.9,
         "ott_platforms": [
           "Zee5"
         ],
@@ -504,7 +502,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 28.0
+        "popularity": 26.8
       },
       {
         "id": 1713187,
@@ -525,7 +523,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 21.5
+        "popularity": 19.3
       },
       {
         "id": 1619638,
@@ -546,30 +544,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 16.5
-      },
-      {
-        "id": 1704200,
-        "title": "Hail Mary",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "26 Nov",
-        "release_date_iso": "2026-11-26",
-        "theatrical_date": "2026-11-26",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "ML",
-        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "rating": 7.3,
-        "ott_platforms": [
-          "Netflix"
-        ],
-        "platform": "Netflix",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 16.3
+        "popularity": 18.6
       },
       {
         "id": 1504729,
@@ -590,14 +565,58 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 14.9
+        "popularity": 14.8
+      },
+      {
+        "id": 1704200,
+        "title": "Hail Mary",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "26 Nov",
+        "release_date_iso": "2026-11-26",
+        "theatrical_date": "2026-11-26",
+        "digital_date": "2026-12-24",
+        "date_verified_in": true,
+        "lang": "ML",
+        "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+        "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+        "rating": 7.5,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 14.3
       }
     ],
     "released": [
       {
+        "id": 1504630,
+        "title": "Mysaa",
+        "status": "RELEASED TODAY",
+        "category": "THEATRICAL",
+        "date": "1 Jan",
+        "release_date_iso": "2027-01-01",
+        "theatrical_date": "2027-01-01",
+        "digital_date": "",
+        "date_verified_in": true,
+        "lang": "TE",
+        "poster_path": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+        "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "NacYvYkzUs0",
+        "trailer_date": "2026-12-20",
+        "date_history": [],
+        "popularity": 3.3
+      },
+      {
         "id": 1260649,
         "title": "Jumanji: Open World",
-        "status": "RELEASED TODAY",
+        "status": "NOW IN THEATRES",
         "category": "THEATRICAL",
         "date": "31 Dec",
         "release_date_iso": "2026-12-31",
@@ -610,10 +629,10 @@
         "rating": 6.9,
         "ott_platforms": [],
         "platform": "",
-        "trailer_key": "SLiWA0DIMQw",
-        "trailer_date": "2026-12-17",
+        "trailer_key": "",
+        "trailer_date": "",
         "date_history": [],
-        "popularity": 215.5
+        "popularity": 221.8
       },
       {
         "id": 1318314,
@@ -628,13 +647,13 @@
         "lang": "TA",
         "poster_path": "/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
         "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-        "rating": 9.7,
+        "rating": 9.5,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 100.2
+        "popularity": 104.7
       },
       {
         "id": 1443139,
@@ -648,7 +667,7 @@
         "date_verified_in": true,
         "lang": "TE",
         "poster_path": "/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
-        "overview": "",
+        "overview": "In the town of Rangampeta, practical young restaurateur Chukka Anandam works hard to pay off the heavy debts left behind by his family's past political ambitions. Just as he finally secures a debt-free future and prepares to marry Alochana, new chaos erupts around the wedding—wreaking havoc and threatening to shatter the peaceful, well-planned life he fou...",
         "rating": 6.0,
         "ott_platforms": [],
         "platform": "",
@@ -670,13 +689,13 @@
         "lang": "HI",
         "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting l...",
-        "rating": 5.7,
+        "rating": 6.0,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 200.1
+        "popularity": 186.7
       },
       {
         "id": 1713187,
@@ -697,7 +716,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 21.5
+        "popularity": 19.3
       },
       {
         "id": 1504729,
@@ -718,7 +737,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 14.9
+        "popularity": 14.8
       },
       {
         "id": 1395907,
@@ -741,7 +760,7 @@
         "trailer_key": "M2wxzsMf7Fw",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 13.3
+        "popularity": 13.2
       },
       {
         "id": 1306500,
@@ -783,7 +802,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.5
+        "popularity": 5.3
       },
       {
         "id": 1170608,
@@ -804,7 +823,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 299.5
+        "popularity": 314.3
       },
       {
         "id": 1675315,
@@ -825,7 +844,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 5.6
+        "popularity": 5.5
       },
       {
         "id": 1003596,
@@ -846,7 +865,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 922.7
+        "popularity": 919.2
       },
       {
         "id": 1417487,
@@ -869,7 +888,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 22.9
+        "popularity": 22.1
       },
       {
         "id": 1585239,
@@ -884,34 +903,13 @@
         "lang": "EN",
         "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
         "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "rating": 7.7,
+        "rating": 7.6,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 57.8
-      },
-      {
-        "id": 1619638,
-        "title": "Idupu Kayitham",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "11 Dec",
-        "release_date_iso": "2026-12-11",
-        "theatrical_date": "2026-12-11",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "TE",
-        "poster_path": "/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
-        "overview": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
-        "rating": 6.5,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 16.5
+        "popularity": 54.8
       }
     ],
     "upcoming": [
@@ -928,7 +926,7 @@
         "lang": "EN",
         "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
         "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-        "rating": 6.9,
+        "rating": 6.6,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
@@ -936,7 +934,7 @@
         "date_history": [
           "DELAYED: 1 Jan -> 8 Jan (2026-12-30)"
         ],
-        "popularity": 50.2
+        "popularity": 49.8
       },
       {
         "id": 1492198,
@@ -951,13 +949,13 @@
         "lang": "EN",
         "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
         "overview": "When a brilliant computer scientist makes an historic breakthrough, he partners with tech entrepreneur Sam Altman, which kicks off an AI arms race.",
-        "rating": 7.2,
+        "rating": 6.8,
         "ott_platforms": [],
         "platform": "",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 23.4
+        "popularity": 23.7
       },
       {
         "id": 1214368,
@@ -978,7 +976,7 @@
         "trailer_key": "lb8FebGKTIg",
         "trailer_date": "2026-12-18",
         "date_history": [],
-        "popularity": 7.1
+        "popularity": 7.8
       },
       {
         "id": 1533741,
@@ -999,7 +997,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 3.7
+        "popularity": 4.0
       },
       {
         "id": 1391239,
@@ -1020,28 +1018,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 36.5
-      },
-      {
-        "id": 1770836,
-        "title": "Border Diaries",
-        "status": "UPCOMING",
-        "category": "THEATRICAL",
-        "date": "29 Jan",
-        "release_date_iso": "2027-01-29",
-        "theatrical_date": "2027-01-29",
-        "digital_date": "",
-        "date_verified_in": true,
-        "lang": "KN",
-        "poster_path": "/7Op6BMXzbN2l25B5t2e7pi7fuEU.jpg",
-        "overview": "Set in an industrial area on the Karnataka-Tamil Nadu border, the story explores the lives of people working there and focuses on emotional borders, love, morality, and survival.",
-        "rating": 0.0,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 3.5
+        "popularity": 37.8
       },
       {
         "id": 1384758,
@@ -1062,7 +1039,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 15.7
+        "popularity": 16.3
       },
       {
         "id": 1147572,
@@ -1083,12 +1060,12 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 14.2
+        "popularity": 15.2
       },
       {
         "id": 1642467,
         "title": "Nikitha",
-        "status": "RELEASE DATE ANNOUNCED",
+        "status": "UPCOMING",
         "category": "THEATRICAL",
         "date": "19 Feb",
         "release_date_iso": "2027-02-19",
@@ -1104,7 +1081,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 4.2
+        "popularity": 3.6
       },
       {
         "id": 1288438,
@@ -1125,10 +1102,31 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 10.9
+        "popularity": 11.4
       }
     ],
     "ott_releases": [
+      {
+        "id": 1654912,
+        "title": "Mayan: Chapter 1",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "3 Dec",
+        "release_date_iso": "2026-12-03",
+        "theatrical_date": "2026-12-03",
+        "digital_date": "2027-01-01",
+        "date_verified_in": true,
+        "lang": "ML",
+        "poster_path": "/rpDMyzBdN2MjJmpFdosPCVqtxI3.jpg",
+        "overview": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
+        "rating": 6.7,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 9.1
+      },
       {
         "id": 1713050,
         "title": "Alias Rukmini",
@@ -1140,7 +1138,7 @@
         "digital_date": "2026-12-31",
         "date_verified_in": true,
         "lang": "TE",
-        "poster_path": "/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
+        "poster_path": "/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
         "overview": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
         "rating": 8.0,
         "ott_platforms": [],
@@ -1148,7 +1146,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 3.8
+        "popularity": 5.6
       },
       {
         "id": 1596658,
@@ -1161,7 +1159,7 @@
         "digital_date": "2026-12-30",
         "date_verified_in": true,
         "lang": "TA",
-        "poster_path": "/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
+        "poster_path": "/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
         "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring peo...",
         "rating": 10.0,
         "ott_platforms": [],
@@ -1169,7 +1167,28 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 3.2
+        "popularity": 4.2
+      },
+      {
+        "id": 1859873,
+        "title": "Modern Missamma",
+        "status": "NOW IN THEATRES",
+        "category": "THEATRICAL",
+        "date": "26 Nov",
+        "release_date_iso": "2026-11-26",
+        "theatrical_date": "2026-11-26",
+        "digital_date": "2026-12-29",
+        "date_verified_in": true,
+        "lang": "TE",
+        "poster_path": "/5iEEDrnelTsZUEyaZO9XBT8jvwS.jpg",
+        "overview": "Gowtham, a site engineer who is ready to settle down, meets Viha, a young woman who wants nothing to do with marriage. As he digs into the reason behind her stand, their clash of views turns into a playful romantic tug-of-war.",
+        "rating": 0.0,
+        "ott_platforms": [],
+        "platform": "",
+        "trailer_key": "",
+        "trailer_date": "",
+        "date_history": [],
+        "popularity": 3.5
       },
       {
         "id": 1322273,
@@ -1192,7 +1211,7 @@
         "trailer_key": "qeKB7vEpcM8",
         "trailer_date": "2026-12-25",
         "date_history": [],
-        "popularity": 105.4
+        "popularity": 103.0
       },
       {
         "id": 1395627,
@@ -1207,7 +1226,7 @@
         "lang": "TE",
         "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
         "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-        "rating": 6.7,
+        "rating": 6.9,
         "ott_platforms": [
           "Zee5"
         ],
@@ -1215,7 +1234,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 28.0
+        "popularity": 26.8
       },
       {
         "id": 1179380,
@@ -1238,7 +1257,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 12.7
+        "popularity": 12.5
       },
       {
         "id": 1533928,
@@ -1261,7 +1280,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 10.1
+        "popularity": 9.4
       },
       {
         "id": 1704200,
@@ -1276,7 +1295,7 @@
         "lang": "ML",
         "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
         "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-        "rating": 7.3,
+        "rating": 7.5,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1284,30 +1303,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 16.3
-      },
-      {
-        "id": 1395907,
-        "title": "Adhure Hum Adhure Tum",
-        "status": "RELEASED",
-        "category": "OTT",
-        "date": "24 Dec",
-        "release_date_iso": "2026-12-24",
-        "theatrical_date": "2026-12-24",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "HI",
-        "poster_path": "/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
-        "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-        "rating": 8.7,
-        "ott_platforms": [
-          "Netflix"
-        ],
-        "platform": "Netflix",
-        "trailer_key": "M2wxzsMf7Fw",
-        "trailer_date": "2026-12-18",
-        "date_history": [],
-        "popularity": 13.3
+        "popularity": 14.3
       },
       {
         "id": 1202167,
@@ -1330,7 +1326,30 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 10.5
+        "popularity": 12.7
+      },
+      {
+        "id": 1395907,
+        "title": "Adhure Hum Adhure Tum",
+        "status": "RELEASED",
+        "category": "OTT",
+        "date": "24 Dec",
+        "release_date_iso": "2026-12-24",
+        "theatrical_date": "2026-12-24",
+        "digital_date": "2026-12-24",
+        "date_verified_in": true,
+        "lang": "HI",
+        "poster_path": "/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+        "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+        "rating": 8.7,
+        "ott_platforms": [
+          "Netflix"
+        ],
+        "platform": "Netflix",
+        "trailer_key": "M2wxzsMf7Fw",
+        "trailer_date": "2026-12-18",
+        "date_history": [],
+        "popularity": 13.2
       },
       {
         "id": 1475799,
@@ -1354,7 +1373,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 6.5
+        "popularity": 6.2
       },
       {
         "id": 1244547,
@@ -1372,30 +1391,6 @@
         "rating": 0.0,
         "ott_platforms": [],
         "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 3.4
-      },
-      {
-        "id": 1634545,
-        "title": "Signal at 11:30",
-        "status": "NOW IN THEATRES",
-        "category": "THEATRICAL",
-        "date": "27 Nov",
-        "release_date_iso": "2026-11-27",
-        "theatrical_date": "2026-11-27",
-        "digital_date": "2026-12-24",
-        "date_verified_in": true,
-        "lang": "TA",
-        "poster_path": "/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
-        "overview": "A late night commute turns into a nightmare when a sudden road encounter triggers pure chaos. Santhosh Prathap and Bhavya Trikha race across dark city streets to escape deadly pursuers in the dark shadows before dawn breaks.",
-        "rating": 0.0,
-        "ott_platforms": [
-          "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
-        ],
-        "platform": "Amazon Prime Video, Amazon Prime Video with Ads",
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
@@ -1422,7 +1417,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 232.1
+        "popularity": 219.2
       },
       {
         "id": 1772549,
@@ -1437,7 +1432,7 @@
         "lang": "HI",
         "poster_path": "/npSoRDwI5OU66T5IHksEzACx3pC.jpg",
         "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
-        "rating": 7.3,
+        "rating": 7.2,
         "ott_platforms": [
           "Netflix"
         ],
@@ -1445,28 +1440,7 @@
         "trailer_key": "",
         "trailer_date": "",
         "date_history": [],
-        "popularity": 22.8
-      },
-      {
-        "id": 1649866,
-        "title": "G.O.A.T",
-        "status": "OTT RELEASE",
-        "category": "OTT",
-        "date": "22 Dec",
-        "release_date_iso": "2026-12-22",
-        "theatrical_date": "2026-03-26",
-        "digital_date": "2026-12-22",
-        "date_verified_in": true,
-        "lang": "TE",
-        "poster_path": "/jFpQcur0qAVPTLAWGEs2AtJKcir.jpg",
-        "overview": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
-        "rating": 10.0,
-        "ott_platforms": [],
-        "platform": "",
-        "trailer_key": "",
-        "trailer_date": "",
-        "date_history": [],
-        "popularity": 3.6
+        "popularity": 22.2
       }
     ]
   },
