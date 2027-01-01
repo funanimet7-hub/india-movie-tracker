@@ -2,8 +2,8 @@
   "schema_version": 1,
   "feature": "trailer_center",
   "region": "IN",
-  "updated_at_iso": "2026-12-31T06:59:43+05:30",
-  "updated_label": "31 Dec, 06:59 AM IST",
+  "updated_at_iso": "2027-01-01T07:10:53+05:30",
+  "updated_label": "1 Jan, 07:10 AM IST",
   "counts": {
     "bollywood": 15,
     "hollywood": 15,
@@ -22,7 +22,7 @@
         "published_date": "27 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/GYgYqnsIUnU/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 4.5
+        "popularity": 4.1
       },
       {
         "id": 1395907,
@@ -34,7 +34,7 @@
         "published_date": "18 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/M2wxzsMf7Fw/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 13.3
+        "popularity": 13.2
       },
       {
         "id": 1214368,
@@ -46,7 +46,7 @@
         "published_date": "18 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/lb8FebGKTIg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 7.1
+        "popularity": 7.8
       },
       {
         "id": 1145110,
@@ -58,7 +58,7 @@
         "published_date": "16 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6AEju7_sZxg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 200.1
+        "popularity": 156.4
       },
       {
         "id": 1417487,
@@ -70,7 +70,19 @@
         "published_date": "4 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/GdQmEBFxuJg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 22.9
+        "popularity": 20.2
+      },
+      {
+        "id": 1827344,
+        "title": "Pyaade",
+        "video_key": "5M9LkuZ7Uhk",
+        "video_title": "Official Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-11-27",
+        "published_date": "27 Nov 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/5M9LkuZ7Uhk/hqdefault.jpg",
+        "lang": "HI",
+        "popularity": 2.7
       },
       {
         "id": 1755816,
@@ -94,7 +106,7 @@
         "published_date": "18 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/5clmFyvV08Q/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.2
+        "popularity": 3.0
       },
       {
         "id": 1209723,
@@ -106,7 +118,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/yTSDTmdLb0k/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 7.3
+        "popularity": 7.2
       },
       {
         "id": 1510775,
@@ -118,7 +130,7 @@
         "published_date": "11 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uwL2o2GnCrg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 4.5
+        "popularity": 4.0
       },
       {
         "id": 1475768,
@@ -130,7 +142,7 @@
         "published_date": "10 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/fA8-gXDoAk8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 4.7
+        "popularity": 4.2
       },
       {
         "id": 1755818,
@@ -142,7 +154,7 @@
         "published_date": "6 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/IhiydXy0LcI/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 5.9
+        "popularity": 5.6
       },
       {
         "id": 1493572,
@@ -166,19 +178,7 @@
         "published_date": "30 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/nCa4BGy3MJ8/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 9.6
-      },
-      {
-        "id": 1783280,
-        "title": "Party Animals",
-        "video_key": "zmA240cE0kE",
-        "video_title": "PARTY ANIMALS | Official Trailer | In Cinemas November 20th",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-10-22",
-        "published_date": "22 Oct 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/zmA240cE0kE/hqdefault.jpg",
-        "lang": "HI",
-        "popularity": 2.5
+        "popularity": 9.1
       },
       {
         "id": 718833,
@@ -190,7 +190,7 @@
         "published_date": "18 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/_WKwVQnoutg/hqdefault.jpg",
         "lang": "HI",
-        "popularity": 3.0
+        "popularity": 3.2
       }
     ],
     "hollywood": [
@@ -204,7 +204,7 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/SLiWA0DIMQw/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 215.5
+        "popularity": 221.8
       },
       {
         "id": 1492198,
@@ -216,7 +216,7 @@
         "published_date": "30 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/kHU6xA3l_Fw/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 23.4
+        "popularity": 22.8
       },
       {
         "id": 1381273,
@@ -228,7 +228,7 @@
         "published_date": "24 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/dUxQ3ltEEwU/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 32.6
+        "popularity": 31.8
       },
       {
         "id": 1003596,
@@ -240,7 +240,7 @@
         "published_date": "23 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/WwXD5OTlyHg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 922.7
+        "popularity": 919.2
       },
       {
         "id": 1559982,
@@ -252,7 +252,7 @@
         "published_date": "16 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/tLdpJLVaVRQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 49.2
+        "popularity": 51.1
       },
       {
         "id": 940009,
@@ -264,7 +264,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/oAmCTknTA6I/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 129.2
+        "popularity": 123.1
       },
       {
         "id": 1391239,
@@ -276,7 +276,7 @@
         "published_date": "10 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/lF9n06SMDPU/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 36.5
+        "popularity": 37.8
       },
       {
         "id": 1457866,
@@ -288,7 +288,7 @@
         "published_date": "6 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/fJH-wfSXnWg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 232.1
+        "popularity": 219.2
       },
       {
         "id": 1538497,
@@ -300,7 +300,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9ke5KSOUl-U/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 44.5
+        "popularity": 44.9
       },
       {
         "id": 1515392,
@@ -312,7 +312,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 37.8
+        "popularity": 33.6
       },
       {
         "id": 1300926,
@@ -324,7 +324,7 @@
         "published_date": "4 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/FjYzudbOzlY/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 50.2
+        "popularity": 52.3
       },
       {
         "id": 1137888,
@@ -336,7 +336,7 @@
         "published_date": "2 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/PEVkJHLq4rQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 47.4
+        "popularity": 43.5
       },
       {
         "id": 1170608,
@@ -348,7 +348,7 @@
         "published_date": "27 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 299.5
+        "popularity": 314.3
       },
       {
         "id": 1286656,
@@ -372,7 +372,7 @@
         "published_date": "14 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/UKaWzMf9Ybc/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 195.9
+        "popularity": 197.1
       }
     ],
     "south_indian": [
@@ -386,7 +386,7 @@
         "published_date": "30 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/c4bDvqeLLsk/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 2.8
+        "popularity": 3.2
       },
       {
         "id": 1322273,
@@ -398,7 +398,7 @@
         "published_date": "25 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/qeKB7vEpcM8/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 105.4
+        "popularity": 99.0
       },
       {
         "id": 1494621,
@@ -410,7 +410,7 @@
         "published_date": "21 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/vwyPoNchE5s/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 5.5
+        "popularity": 5.3
       },
       {
         "id": 1504630,
@@ -422,7 +422,7 @@
         "published_date": "20 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/NacYvYkzUs0/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 3.0
+        "popularity": 3.3
       },
       {
         "id": 1443139,
@@ -446,7 +446,7 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/elf-RA_WuOM/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 100.2
+        "popularity": 104.7
       },
       {
         "id": 1504729,
@@ -458,11 +458,11 @@
         "published_date": "17 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/OE0tIlx6smE/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 14.9
+        "popularity": 14.8
       },
       {
         "id": 1654912,
-        "title": "Mayan - Chapter 1",
+        "title": "Mayan: Chapter 1",
         "video_key": "2Fb1IePIEGU",
         "video_title": "Success Trailer",
         "trailer_type": "TRAILER",
@@ -470,7 +470,7 @@
         "published_date": "16 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/2Fb1IePIEGU/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 9.2
+        "popularity": 9.1
       },
       {
         "id": 1770836,
@@ -494,7 +494,7 @@
         "published_date": "10 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/KueirYhyjBU/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 21.5
+        "popularity": 19.3
       },
       {
         "id": 1675315,
@@ -506,7 +506,7 @@
         "published_date": "10 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/k1tnE89PaxA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 5.6
+        "popularity": 5.5
       },
       {
         "id": 1733518,
@@ -521,18 +521,6 @@
         "popularity": 8.2
       },
       {
-        "id": 1752428,
-        "title": "Paathira Kurukkan",
-        "video_key": "qFY46uxYG3E",
-        "video_title": "OFFICIAL TRAILER",
-        "trailer_type": "TRAILER",
-        "published_iso": "2026-12-08",
-        "published_date": "8 Dec 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/qFY46uxYG3E/hqdefault.jpg",
-        "lang": "ML",
-        "popularity": 2.5
-      },
-      {
         "id": 1704200,
         "title": "Hail Mary",
         "video_key": "xWoUyZ1ZnKM",
@@ -542,7 +530,7 @@
         "published_date": "3 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/xWoUyZ1ZnKM/hqdefault.jpg",
         "lang": "ML",
-        "popularity": 16.3
+        "popularity": 14.3
       },
       {
         "id": 1402181,
@@ -554,7 +542,19 @@
         "published_date": "2 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/1Zydh3CSMYA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 26.5
+        "popularity": 26.1
+      },
+      {
+        "id": 1503283,
+        "title": "Makkal Kaavalan",
+        "video_key": "_kmYit57O_4",
+        "video_title": "Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-11-30",
+        "published_date": "30 Nov 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/_kmYit57O_4/hqdefault.jpg",
+        "lang": "TA",
+        "popularity": 5.1
       }
     ],
     "hindi_dubbed": [
@@ -568,7 +568,7 @@
         "published_date": "25 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/qeKB7vEpcM8/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 105.4,
+        "popularity": 99.0,
         "hindi_dubbed": true
       },
       {
@@ -581,7 +581,7 @@
         "published_date": "20 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/NacYvYkzUs0/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 3.0,
+        "popularity": 3.3,
         "hindi_dubbed": true
       },
       {
@@ -594,7 +594,7 @@
         "published_date": "2 Dec 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/1Zydh3CSMYA/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 26.5,
+        "popularity": 26.1,
         "hindi_dubbed": true
       },
       {
@@ -607,7 +607,7 @@
         "published_date": "27 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/RpjvbsqyUUQ/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 6.1,
+        "popularity": 5.7,
         "hindi_dubbed": true
       },
       {
@@ -620,7 +620,7 @@
         "published_date": "26 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/R3AzRsIqxb0/hqdefault.jpg",
         "lang": "TE",
-        "popularity": 28.0,
+        "popularity": 26.8,
         "hindi_dubbed": true
       },
       {
@@ -633,7 +633,7 @@
         "published_date": "23 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/WwXD5OTlyHg/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 922.7,
+        "popularity": 919.2,
         "hindi_dubbed": true
       },
       {
@@ -646,7 +646,7 @@
         "published_date": "14 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/6ov8KjUENv0/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 23.1,
+        "popularity": 22.0,
         "hindi_dubbed": true
       },
       {
@@ -659,7 +659,7 @@
         "published_date": "12 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/oAmCTknTA6I/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 129.2,
+        "popularity": 123.1,
         "hindi_dubbed": true
       },
       {
@@ -672,7 +672,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9ke5KSOUl-U/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 44.5,
+        "popularity": 44.9,
         "hindi_dubbed": true
       },
       {
@@ -685,7 +685,7 @@
         "published_date": "5 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/zHSYXDLH4io/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 37.8,
+        "popularity": 33.6,
         "hindi_dubbed": true
       },
       {
@@ -698,7 +698,7 @@
         "published_date": "4 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/FjYzudbOzlY/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 50.2,
+        "popularity": 52.3,
         "hindi_dubbed": true
       },
       {
@@ -711,7 +711,7 @@
         "published_date": "2 Nov 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/PEVkJHLq4rQ/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 47.4,
+        "popularity": 43.5,
         "hindi_dubbed": true
       },
       {
@@ -724,20 +724,7 @@
         "published_date": "27 Oct 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/uJqaGLmZpGo/hqdefault.jpg",
         "lang": "EN",
-        "popularity": 299.5,
-        "hindi_dubbed": true
-      },
-      {
-        "id": 1612811,
-        "title": "Disco",
-        "video_key": "1tbm9VSkYG4",
-        "video_title": "Official Teaser",
-        "trailer_type": "TEASER",
-        "published_iso": "2026-10-22",
-        "published_date": "22 Oct 2026",
-        "thumbnail_url": "https://i.ytimg.com/vi/1tbm9VSkYG4/hqdefault.jpg",
-        "lang": "ML",
-        "popularity": 2.3,
+        "popularity": 314.3,
         "hindi_dubbed": true
       },
       {
@@ -750,7 +737,20 @@
         "published_date": "14 Sep 2026",
         "thumbnail_url": "https://i.ytimg.com/vi/9NwfsabL4js/hqdefault.jpg",
         "lang": "TA",
-        "popularity": 5.7,
+        "popularity": 5.4,
+        "hindi_dubbed": true
+      },
+      {
+        "id": 1400336,
+        "title": "Focker In-Law",
+        "video_key": "9CKu3WoMYCg",
+        "video_title": "Official International Trailer",
+        "trailer_type": "TRAILER",
+        "published_iso": "2026-09-03",
+        "published_date": "3 Sep 2026",
+        "thumbnail_url": "https://i.ytimg.com/vi/9CKu3WoMYCg/hqdefault.jpg",
+        "lang": "EN",
+        "popularity": 96.4,
         "hindi_dubbed": true
       }
     ]
